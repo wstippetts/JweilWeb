@@ -10,25 +10,25 @@
 |---|---|
 | Requesting tech | Scott |
 | Client name | Jweil Foodservice |
-| Client industry | Foodservice [TBD – confirm: distribution, restaurant supply, etc.] |
-| Client location / service area | [City, state; local vs. regional vs. national] |
-| Project type | [New site / redesign / migration / landing page] |
-| Existing site URL (if any) | [URL or none] |
-| Domain name & registrar | jweil.com – registrar [TBD], access [TBD] |
-| Hosting platform | [TBD – must be confirmed in discovery] |
-| Primary goal of the site | [Leads, calls, bookings, e-commerce, info, recruiting] |
-| Target audience | [Who visits and why] |
-| Required pages | [Home, About, Services, Contact, …] |
-| Required features | [Forms, booking, blog, store, client portal, maps, chat] |
-| Integrations | [CRM, email marketing, payment, scheduling, analytics] |
-| Brand assets available | [Logo files, fonts, photos, brand guide – yes/no, where] |
-| Content status | [Client supplies / AI drafts / mixed] |
-| Color scheme | [TBD – confirm in discovery] |
+| Client industry | Broadline foodservice distributor |
+| Client location / service area | 5907 W Clinton St, Boise, ID 83704 (per directory listings; confirm). Service area TBD |
+| Project type | New site – first website for the company |
+| Existing site URL (if any) | None (jweil.com currently returns 403) |
+| Domain name & registrar | jweil.com – registrar TBD; DNS managed in the hosting control panel |
+| Hosting platform | Shared hosting on ny201.whpservers.com, DirectAdmin panel (port 2222, Evolution skin). Credentials held by Scott, not stored here |
+| Primary goal of the site | Brochure: credibility, local SEO, and inbound leads |
+| Target audience | Restaurants, schools, healthcare, and other foodservice operators in the service area (confirm) |
+| Required pages | Single brochure page (sections), plus privacy policy, accessibility statement, thank-you, and 404 |
+| Required features | Contact form to leads@jweil.com (a forwarder); immersive, motion-aware UI |
+| Integrations | Google Analytics 4 and Search Console (TBD); Google Business Profile alignment |
+| Brand assets available | No logo files yet – stub logo. 2 building photos (assets/source-photos). Signage reads "J. WEIL & CO." |
+| Content status | AI drafts; client approves |
+| Color scheme | Blue and white (exact hex TBD from research) |
 | Competitor or reference sites | [URLs the client likes or competes with] |
-| Compliance needs | [HIPAA, PCI, ADA, GDPR/CCPA, industry-specific] |
-| Budget / timeline | [Budget range, launch date] |
-| Ongoing maintenance | [DCS-managed / client-managed / TBD] |
-| Additional notes | [Anything else] |
+| Compliance needs | ADA / WCAG 2.2 AA. Form collects contact info only, no sensitive data |
+| Budget / timeline | TBD |
+| Ongoing maintenance | TBD |
+| Additional notes | Owner preference: credit to Scott only, no AI attribution anywhere |
 
 ---
 
