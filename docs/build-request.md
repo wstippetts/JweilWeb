@@ -23,7 +23,7 @@
 | Integrations | Google Analytics 4 and Search Console (TBD); Google Business Profile alignment |
 | Brand assets available | No logo files yet – stub logo. 2 building photos (assets/source-photos). Signage reads "J. WEIL & CO." |
 | Content status | AI drafts; client approves |
-| Color scheme | Blue and white (exact hex TBD from research) |
+| Color scheme | Blue and white. No logo or hex values found online (see docs/research.md); placeholder navy until client supplies |
 | Competitor or reference sites | [URLs the client likes or competes with] |
 | Compliance needs | ADA / WCAG 2.2 AA. Form collects contact info only, no sensitive data |
 | Budget / timeline | TBD |

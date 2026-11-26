@@ -85,10 +85,14 @@ Supporting pages: `/privacy`, `/accessibility`, `/thank-you`, and a custom `404`
 
 ## 9. Decisions needed from you
 
-1. **Display name:** "J. Weil & Co." (building signage) or "J Weil Foodservice" (directory listings)?
-2. **Phone, hours and service area:** confirm, or let me use what the research finds and mark it for client review
-3. **Product categories and customer types:** OK to use the typical broadline list above as a draft?
-4. **Form sending:** create a mailbox `website@jweil.com` in DirectAdmin for authenticated sending (recommended), or use the server's built-in mail function?
-5. **Analytics:** Google Analytics 4 (needs a cookie notice), a privacy-friendly alternative, or none at launch?
-6. **Staging subdomain:** OK to create `staging.jweil.com`?
-7. **Launch date** and who gives client sign-off
+Public research is in `research.md`. No logo or brand hex colors were found online.
+
+1. **Display name:** "J. Weil & Co." (signage), "J Weil Foodservice" (listings), or another variant? The FMCSA record also shows the legal name as Great Western Frozen Foods, DBA J Weil Foodservice.
+2. **Heritage claim:** founded **1903** ("Idaho's oldest broadline foodservice distributor") or **1947** (BBB)? If it's 1903, that's the strongest headline the site could have.
+3. **Confirm details found:** phone (208) 377-0590, hours Mon–Fri 8–4:30, service area "Idaho and surrounding states" (which states?)
+4. **Customers and products:** use the researched lists (restaurants, schools, hospitals, nursing homes, day cares, and the public; dairy, produce, meat, seafood, frozen, international, Schwan's) as a draft for the client to review?
+5. **Form sending:** create a mailbox `website@jweil.com` in DirectAdmin for authenticated sending (recommended), or use the server's built-in mail function?
+6. **Analytics:** Google Analytics 4 (needs a cookie notice), a privacy-friendly alternative, or none at launch?
+7. **Staging subdomain:** OK to create `staging.jweil.com`?
+8. **Launch date**, and who gives client sign-off
+9. **Logo and blue shade:** ask the client for a logo file. Until then I'll use a placeholder in a deep "trust" navy with a brighter accent blue, which is easy to swap later.
