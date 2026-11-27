@@ -23,6 +23,7 @@ Everything below comes from public listings. **The client must confirm it before
 | Customers | Restaurants, nursing homes, day cares, hospitals, school districts; also sells to the public | Company wording plus a review |
 | Service area | "Idaho and surrounding states" | Company wording – which states? |
 | Products | Dairy, eggs, produce, meat, seafood, frozen, desserts, ice cream, international, snacks, beverages, paper products; distributor for Schwan's Food Service (pizza, Asian) | Directory tags – verify |
+| Pocahontas Foods | Owned by J. Weil (per Scott, 2026-11-26). Trucks are lettered "Pocahontas Foods USA Distributor" | Confirmed by Scott |
 | Fleet | 5 trucks, 3 drivers (private carrier) | FMCSA |
 
 ## Sources

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the J. Weil Foodservice logo set (SVG + PNG) from the Marcellus font (SIL OFL).
+"""Build the J. Weil Foodservice logo set (SVG + PNG) from Marcellus and Alex Brush (both SIL OFL).
 
 Usage: python3 tools/build_logo.py
 Requires: python3-fonttools, librsvg2-bin (rsvg-convert)
@@ -13,7 +13,6 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parent.parent
-FONT = TTFont(ROOT / "tools/fonts/Marcellus-Regular.ttf")
 OUT = ROOT / "assets/brand"
 
 NAVY = "#1B2F6B"
@@ -21,26 +20,43 @@ RED = "#A3323E"
 WHITE = "#FFFFFF"
 RED_ON_NAVY = "#E05A66"  # lighter red so the shaft still reads on navy
 
-GS = FONT.getGlyphSet()
-CMAP = FONT.getBestCmap()
-UPM = FONT["head"].unitsPerEm
-CAP = FONT["OS/2"].sCapHeight or 700
 
 
-def text_path(text, cap_px, x, baseline, tracking=0.0, skew=0.0):
+def load_font(file):
+    f = TTFont(ROOT / "tools/fonts" / file)
+    gs = f.getGlyphSet()
+    cap = f["OS/2"].sCapHeight
+    if not cap:  # some script fonts leave it blank: measure the H instead
+        from fontTools.pens.boundsPen import BoundsPen
+        bp = BoundsPen(gs)
+        gs[f.getBestCmap()[ord("H")]].draw(bp)
+        cap = bp.bounds[3]
+    return {"gs": gs, "cmap": f.getBestCmap(), "cap": cap}
+
+
+FONTS = {
+    "serif": load_font("Marcellus-Regular.ttf"),    # J. WEIL / FOODSERVICE
+    "script": load_font("AlexBrush-Regular.ttf"),   # Pocahontas
+}
+CAP = FONTS["serif"]["cap"]
+
+
+def text_path(text, cap_px, x, baseline, tracking=0.0, skew=0.0, font="serif"):
     """Return (svg path d, width in px) for text set at a given cap height.
 
     tracking: extra space per letter, as a fraction of cap height.
     skew: horizontal slant (0.2 = about 11 degrees), used for the italic "J. WEIL".
     """
-    s = cap_px / CAP
-    pen = SVGPathPen(GS)
+    F = FONTS[font]
+    gs = F["gs"]
+    s = cap_px / F["cap"]
+    pen = SVGPathPen(gs)
     cx = 0.0
-    names = [CMAP[ord(ch)] for ch in text]
+    names = [F["cmap"][ord(ch)] for ch in text]
     for i, name in enumerate(names):
         tp = TransformPen(pen, (s, 0, s * skew, -s, x + cx, baseline))
-        GS[name].draw(tp)
-        cx += GS[name].width * s
+        gs[name].draw(tp)
+        cx += gs[name].width * s
         if i < len(names) - 1:
             cx += tracking * cap_px
     return pen.getCommands(), cx
@@ -64,8 +80,8 @@ def text_el(d, ink, weight):
     return f'<path d="{d}" fill="{ink}"{stroke}/>'
 
 
-def measure(text, cap_px, tracking=0.0):
-    return text_path(text, cap_px, 0, 0, tracking)[1]
+def measure(text, cap_px, tracking=0.0, skew=0.0, font="serif"):
+    return text_path(text, cap_px, 0, 0, tracking, skew, font)[1]
 
 
 def chevron(x, y, h, w, t):
@@ -84,8 +100,12 @@ def arrowhead(tip, y, length, half):
             f"Q{tip - length * 0.45:.1f},{y + half * 0.35:.1f} {tip:.1f},{y:.1f} Z")
 
 
-def lockup(ink, shaft, show_city=True, bg=None, pad=40):
-    """Primary stacked logo: J. WEIL / FOODSERVICE / arrow (with optional city)."""
+def lockup(ink, shaft, show_city=True, bg=None, pad=40, pocahontas=False):
+    """Primary stacked logo: J. WEIL / FOODSERVICE / arrow.
+
+    The arrow carries "BOISE · IDAHO" (show_city) or, with pocahontas=True, the
+    "Pocahontas / Foods USA Distributor" script as on the delivery trucks.
+    """
     # Sizes, in px, from the truck lettering's proportions
     j_cap, weil_cap, food_cap = 118, 84, 96  # J is 1.32x its cap height once raised
     food_track = 0.06
@@ -121,7 +141,25 @@ def lockup(ink, shaft, show_city=True, bg=None, pad=40):
     shaft_t = 5.5
 
     parts = []
-    if show_city:
+    bottom = ya + head_half
+    if pocahontas:
+        p_cap = 50
+        p_w = measure("Pocahontas", p_cap, font="script")
+        px0 = (width - p_w) / 2
+        p_base = ya + p_cap * 0.32  # shaft runs through the lower half of the script, like the truck
+        p_d, _ = text_path("Pocahontas", p_cap, px0, p_base, font="script")
+        sub = "Foods USA Distributor"
+        s_cap, s_skew = 15, 0.18
+        s_w = measure(sub, s_cap, 0.04, s_skew)
+        s_base = p_base + 12 + s_cap
+        s_d, _ = text_path(sub, s_cap, (width - s_w) / 2, s_base, 0.04, s_skew)
+        gap = 10
+        parts.append(f'<rect x="{shaft_x0:.1f}" y="{ya - shaft_t / 2:.1f}" width="{px0 - gap - shaft_x0:.1f}" height="{shaft_t}" fill="{shaft}"/>')
+        parts.append(f'<rect x="{px0 + p_w + gap:.1f}" y="{ya - shaft_t / 2:.1f}" width="{shaft_x1 - (px0 + p_w + gap):.1f}" height="{shaft_t}" fill="{shaft}"/>')
+        parts.append(text_el(p_d, shaft, 1.6))
+        parts.append(text_el(s_d, shaft, 0.4))
+        bottom = max(bottom, s_base + 4)
+    elif show_city:
         city_cap = 21
         city_track = 0.42
         city_w = measure("BOISE · IDAHO", city_cap, city_track)
@@ -137,7 +175,7 @@ def lockup(ink, shaft, show_city=True, bg=None, pad=40):
         parts.append(f'<path d="{d}" fill="{color}"/>')
     parts.append(f'<path d="{arrowhead(x_end, ya, head_len, head_half)}" fill="{ink}"/>')
 
-    height = ya + head_half + pad
+    height = bottom + pad
     bg_rect = f'<rect width="100%" height="100%" fill="{bg}"/>' if bg else ""
     body = "\n  ".join([
         text_el(j_d, ink, 3.2),
@@ -224,6 +262,9 @@ def main():
     files = {
         "jweil-logo.svg": lockup(NAVY, RED),
         "jweil-logo-no-city.svg": lockup(NAVY, RED, show_city=False),
+        "jweil-logo-pocahontas.svg": lockup(NAVY, RED, pocahontas=True),
+        "jweil-logo-pocahontas-white.svg": lockup(WHITE, RED_ON_NAVY, pocahontas=True),
+        "jweil-logo-pocahontas-on-navy.svg": lockup(WHITE, RED_ON_NAVY, bg=NAVY, pocahontas=True),
         "jweil-logo-navy.svg": lockup(NAVY, NAVY),
         "jweil-logo-white.svg": lockup(WHITE, RED_ON_NAVY),
         "jweil-logo-on-navy.svg": lockup(WHITE, RED_ON_NAVY, bg=NAVY),
@@ -237,7 +278,7 @@ def main():
 
     png_dir = OUT / "png"
     png_dir.mkdir(exist_ok=True)
-    for name in ("jweil-logo", "jweil-logo-no-city", "jweil-logo-navy", "jweil-logo-white", "jweil-logo-on-navy"):
+    for name in ("jweil-logo", "jweil-logo-no-city", "jweil-logo-pocahontas", "jweil-logo-pocahontas-white", "jweil-logo-pocahontas-on-navy", "jweil-logo-navy", "jweil-logo-white", "jweil-logo-on-navy"):
         png(OUT / f"{name}.svg", png_dir / f"{name}-2000.png", width=2000)
         png(OUT / f"{name}.svg", png_dir / f"{name}-600.png", width=600)
     png(OUT / "jweil-mark.svg", png_dir / "jweil-mark-512.png", width=512)
