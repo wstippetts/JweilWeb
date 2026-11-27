@@ -21,9 +21,9 @@
 | Required pages | Single brochure page (sections), plus privacy policy, accessibility statement, thank-you, and 404 |
 | Required features | Contact form to leads@jweil.com (a forwarder); immersive, motion-aware UI |
 | Integrations | Google Analytics 4 and Search Console (TBD); Google Business Profile alignment |
-| Brand assets available | No logo files yet – stub logo. 2 building photos (assets/source-photos). Signage reads "J. WEIL & CO." |
+| Brand assets available | Logo redrawn from truck lettering (assets/brand). 2 building photos (assets/source-photos). Signage reads "J. WEIL & CO." |
 | Content status | AI drafts; client approves |
-| Color scheme | Blue and white. No logo or hex values found online (see docs/research.md); placeholder navy until client supplies |
+| Color scheme | Navy #1B2F6B + white, with red #A3323E accent (from truck logo; see assets/brand/README.md) |
 | Competitor or reference sites | [URLs the client likes or competes with] |
 | Compliance needs | ADA / WCAG 2.2 AA. Form collects contact info only, no sensitive data |
 | Budget / timeline | TBD |

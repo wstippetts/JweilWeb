@@ -26,3 +26,7 @@ desktop.ini
 
 # Original photos (full size, may contain GPS data). Web versions live in assets/img/
 assets/source-photos/
+
+# Python tooling
+.venv/
+__pycache__/
