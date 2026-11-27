@@ -172,17 +172,36 @@ def mark(bg, ink, shaft, rounded=True):
     return svg(size, size, bg_rect, body)
 
 
+def jw_monogram(j_cap, w_cap, gap, skew, x, baseline):
+    """Italic 'JW': tall J with its hook on the baseline, smaller W beside it (like the logo)."""
+    s = j_cap / CAP
+    j_d, j_w = text_path("J", j_cap, x, baseline - J_DESC * s, 0, skew)
+    w_d, w_w = text_path("W", w_cap, x + j_w + gap, baseline, 0, skew)
+    return j_d + " " + w_d
+
+
+def path_bounds(d_builder):
+    """Bounds of the glyph outlines drawn by d_builder(pen-transform-free) using fontTools."""
+    from fontTools.svgLib.path import parse_path
+    from fontTools.pens.boundsPen import BoundsPen
+    pen = BoundsPen(None)
+    parse_path(d_builder, pen)
+    return pen.bounds
+
+
 def favicon(bg, ink):
-    """Small-size icon: just a bold 'J.' (the arrow can't be read at 16-48 px)."""
+    """Small-size icon: a bold italic 'JW' monogram (the arrow can't be read at 16-48 px)."""
     size = 512
     skew = 0.21
-    j_cap = 300
-    _, j_w = j_dot(j_cap, 0, 0, skew)
-    x = (size - j_w) / 2 - 30
-    y = 430
-    j_d, _ = j_dot(j_cap, x, y, skew)
+    j_cap, w_cap, gap = 236, 196, -6
+    weight = 14
+    # Draw once at the origin to measure, then center optically in the square
+    xmin, ymin, xmax, ymax = path_bounds(jw_monogram(j_cap, w_cap, gap, skew, 0, 0))
+    x = (size - (xmax - xmin)) / 2 - xmin
+    y = (size - (ymax - ymin)) / 2 - ymin + 6  # sit slightly low: reads as centered
+    d = jw_monogram(j_cap, w_cap, gap, skew, x, y)
     bg_rect = f'<rect width="{size}" height="{size}" rx="96" fill="{bg}"/>'
-    return svg(size, size, bg_rect, text_el(j_d, ink, 14))
+    return svg(size, size, bg_rect, text_el(d, ink, weight))
 
 
 def svg(w, h, bg_rect, body):
@@ -211,6 +230,7 @@ def main():
         "jweil-mark.svg": mark(NAVY, WHITE, RED_ON_NAVY),
         "jweil-mark-light.svg": mark(WHITE, NAVY, RED),
         "favicon.svg": favicon(NAVY, WHITE),
+        "favicon-light.svg": favicon(WHITE, NAVY),
     }
     for name, content in files.items():
         (OUT / name).write_text(content)
@@ -224,6 +244,9 @@ def main():
     for size in (32, 180, 192, 512):
         png(OUT / "favicon.svg", png_dir / f"favicon-{size}.png", width=size)
     png(OUT / "jweil-mark-light.svg", png_dir / "jweil-mark-light-512.png", width=512)
+    # Legacy favicon.ico with 16/32/48 px images, for older browsers
+    from PIL import Image
+    Image.open(png_dir / "favicon-512.png").save(OUT / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
     print("Wrote", len(files), "SVGs and PNGs to", OUT.relative_to(ROOT))
 
 

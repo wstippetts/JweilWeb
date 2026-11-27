@@ -12,7 +12,8 @@ Redrawn from the logo on the company's delivery truck (Facebook page photo, Aug 
 | `jweil-logo-white.svg` | Transparent, for photos or navy backgrounds |
 | `jweil-logo-on-navy.svg` | White logo on a navy panel |
 | `jweil-mark.svg` / `jweil-mark-light.svg` | Square "J." + arrow icon: social profile pictures, app tiles |
-| `favicon.svg`, `png/favicon-*.png` | Browser tab / home-screen icon ("J." only, legible at 16–32 px) |
+| `favicon.svg`, `favicon.ico`, `png/favicon-*.png` | Browser tab / home-screen icon: italic "JW" monogram, legible at 16–32 px |
+| `favicon-light.svg` | Navy "JW" on white, for light placements |
 | `png/*-2000.png`, `png/*-600.png` | Raster copies for Word, email signatures, and social posts |
 
 ## Colors
