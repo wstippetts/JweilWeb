@@ -185,8 +185,8 @@ $message  = clean_text($in('message'));
 if ($name === '' || len($name) > 100) {
     $errors['name'] = 'required';
 }
-if ($business === '' || len($business) > 150) {
-    $errors['business'] = 'required';
+if (len($business) > 150) {
+    $errors['business'] = 'too_long';
 }
 if (len($email) > 254 || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $errors['email'] = 'invalid';
@@ -197,7 +197,7 @@ if ($phone !== '' && (len($phone) > 30 || !preg_match('/^[0-9 ()+.\-x]{7,30}$/i'
 if (len($city) > 100) {
     $errors['city'] = 'too_long';
 }
-if (!in_array($type, TYPES, true)) {
+if ($type !== '' && !in_array($type, TYPES, true)) {
     $errors['type'] = 'invalid';
 }
 if ($message === '' || len($message) > 5000) {
@@ -217,7 +217,7 @@ if (!rate_ok($rateDir, $_SERVER['REMOTE_ADDR'] ?? 'unknown', $rateLimit, $rateWi
 // ---- Send -------------------------------------------------------------
 $from    = clean_line((string) $config['from']);
 $to      = clean_line((string) $config['to']);
-$subject = '=?UTF-8?B?' . base64_encode('Website inquiry: ' . $business) . '?=';
+$subject = '=?UTF-8?B?' . base64_encode('Website inquiry: ' . ($business !== '' ? $business : $name)) . '?=';
 
 $body = "New website inquiry\n\n"
     . "Name: $name\n"

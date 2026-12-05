@@ -125,7 +125,7 @@
 
   if (/[?&]error=1(&|$)/.test(location.search) && banner) banner.hidden = false;
 
-  fetch('/contact.php?token=1', { headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
+  fetch('contact.php?token=1', { headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
     .then(function (r) { return r.json(); })
     .then(function (d) { if (d && d.ts && tsField) tsField.value = d.ts; })
     .catch(function () {});
@@ -173,7 +173,7 @@
       headers: { 'X-Requested-With': 'fetch', 'Accept': 'application/json' },
       credentials: 'same-origin'
     }).then(function (r) { return r.json(); }).then(function (d) {
-      if (d && d.ok) { window.location.href = '/thank-you.html'; return; }
+      if (d && d.ok) { window.location.href = 'thank-you.html'; return; }
       btn.disabled = false;
       status.textContent = '';
       if (d && d.errors && showErrors(d.errors)) { status.textContent = 'Please fix the highlighted fields.'; }

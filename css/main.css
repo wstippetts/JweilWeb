@@ -1,7 +1,7 @@
 /* Jweil Foodservice */
 @font-face {
   font-family: "Marcellus";
-  src: url("/fonts/Marcellus-Regular.ttf") format("truetype");
+  src: url("../fonts/Marcellus-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
