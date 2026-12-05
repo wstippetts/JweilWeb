@@ -30,3 +30,6 @@ assets/source-photos/
 # Python tooling
 .venv/
 __pycache__/
+
+# Real site config (lives outside public_html; never commit)
+config.php
