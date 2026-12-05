@@ -183,13 +183,15 @@ ul { margin: 0; padding: 0; }
 .map-state { stroke: var(--navy); stroke-width: 2; stroke-linejoin: round; }
 .map-state--or { fill: #dbe5f8; }
 .map-state--id { fill: #c3d3f2; }
+.map-state--mt { fill: #eceff5; stroke-dasharray: 4 4; }
 .map-label { font: 700 14px var(--font-body); letter-spacing: .2em; fill: var(--navy); opacity: .7; }
 .route { fill: none; stroke: var(--red); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
 .js .route { stroke-dashoffset: calc(1 - var(--route-p, 0)); }
 .stop { fill: #fff; stroke: var(--red); stroke-width: 3; }
-.boise-ring { fill: rgba(27, 47, 107, .18); transform-origin: 318px 262px; animation: pulse 2.4s ease-out infinite; }
+.boise-ring { fill: rgba(27, 47, 107, .18); transform-origin: 244px 258px; animation: pulse 2.4s ease-out infinite; }
 .boise-dot { fill: var(--navy); stroke: #fff; stroke-width: 3; }
 .map-city { font: 700 18px var(--font-body); fill: var(--navy); paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.map-town { font: 700 14px var(--font-body); fill: var(--navy); paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 @keyframes pulse { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.8); opacity: 0; } }
 
 /* About / prose */

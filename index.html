@@ -72,7 +72,12 @@
       ],
       "areaServed": [
         { "@type": "State", "name": "Idaho" },
-        { "@type": "State", "name": "Oregon" }
+        { "@type": "State", "name": "Oregon" },
+        { "@type": "City", "name": "Baker City, Oregon" },
+        { "@type": "City", "name": "McCall, Idaho" },
+        { "@type": "City", "name": "Murphy, Idaho" },
+        { "@type": "City", "name": "Burley, Idaho" },
+        { "@type": "City", "name": "Adrian, Oregon" }
       ],
       "parentOrganization": { "@id": "https://jweil.com/#organization" }
     }
@@ -264,10 +269,11 @@
     <div class="area-text reveal">
       <p class="eyebrow">Service Area</p>
       <h2 id="area-title">Delivering across Idaho and Oregon</h2>
-      <p class="section-lead">Our trucks deliver from Boise, with a focus on the Treasure Valley and routes reaching out across both states.</p>
+      <p class="section-lead">Our trucks deliver from Boise across southern Idaho and eastern Oregon, from Baker City and McCall to Burley, and every community in between.</p>
       <ul class="check-list">
-        <li>Idaho and Oregon</li>
-        <li>Treasure Valley focus</li>
+        <li>Baker City and Adrian, Oregon</li>
+        <li>McCall, Murphy and Burley, Idaho</li>
+        <li>Every community in between</li>
         <li>Our own trucks and drivers</li>
         <li>Restaurants, schools, healthcare and day cares</li>
       </ul>
@@ -275,23 +281,31 @@
     </div>
     <figure class="area-map reveal">
       <svg class="map" viewBox="0 0 600 420" role="img" aria-labelledby="map-title map-desc" focusable="false">
-        <title id="map-title">Map of Idaho and Oregon with Boise marked</title>
-        <desc id="map-desc">Stylized map showing Oregon to the west and Idaho to the east. Delivery routes radiate from Boise in southwest Idaho into both states.</desc>
-        <path class="map-state map-state--or" d="M40 120 L120 100 L210 108 L300 118 L300 395 L40 395 Z"/>
-        <path class="map-state map-state--id" d="M330 18 L388 18 L396 118 L430 150 L452 168 L470 262 L505 300 L505 395 L300 395 L300 118 L322 96 Z"/>
-        <text class="map-label" x="150" y="290" text-anchor="middle">OREGON</text>
-        <text class="map-label" x="415" y="340" text-anchor="middle">IDAHO</text>
-        <path class="route" pathLength="1" d="M318 262 C 280 250, 230 235, 170 215"/>
-        <path class="route" pathLength="1" d="M318 262 C 280 290, 220 320, 140 335"/>
-        <path class="route" pathLength="1" d="M318 262 C 350 220, 390 170, 365 90"/>
-        <path class="route" pathLength="1" d="M318 262 C 370 270, 430 270, 465 300"/>
-        <circle class="stop" cx="170" cy="215" r="5"/>
-        <circle class="stop" cx="140" cy="335" r="5"/>
-        <circle class="stop" cx="365" cy="90" r="5"/>
-        <circle class="stop" cx="465" cy="300" r="5"/>
-        <circle class="boise-ring" cx="318" cy="262" r="16"/>
-        <circle class="boise-dot" cx="318" cy="262" r="8"/>
-        <text class="map-city" x="334" y="252">Boise</text>
+        <title id="map-title">Map of southern Idaho and eastern Oregon with delivery routes from Boise</title>
+        <desc id="map-desc">Stylized map showing Oregon to the west and Idaho to the east. Delivery routes run from Boise west to Baker City and Adrian in Oregon, north to McCall, south to Murphy, and southeast to Burley in Idaho.</desc>
+        <path class="map-state map-state--mt" d="M431 0 L478 104 L516 157 L600 157 L600 0 Z"/>
+        <path class="map-state map-state--or" d="M0 0 L218 0 L212 45 L201 100 L172 179 L172 420 L0 420 Z"/>
+        <path class="map-state map-state--id" d="M218 0 L431 0 L478 104 L516 157 L600 157 L600 420 L172 420 L172 179 L201 100 L212 45 Z"/>
+        <text class="map-label" x="80" y="350" text-anchor="middle">OREGON</text>
+        <text class="map-label" x="440" y="270" text-anchor="middle">IDAHO</text>
+        <path class="route" pathLength="1" d="M244 258 C 215 215, 150 170, 105 127"/>
+        <path class="route" pathLength="1" d="M244 258 C 235 210, 250 150, 252 111"/>
+        <path class="route" pathLength="1" d="M244 258 C 300 290, 380 360, 449 376"/>
+        <path class="route" pathLength="1" d="M244 258 C 235 275, 222 290, 214 300"/>
+        <path class="route" pathLength="1" d="M244 258 C 215 250, 190 245, 164 242"/>
+        <circle class="stop" cx="105" cy="127" r="5"/>
+        <circle class="stop" cx="252" cy="111" r="5"/>
+        <circle class="stop" cx="449" cy="376" r="5"/>
+        <circle class="stop" cx="214" cy="300" r="5"/>
+        <circle class="stop" cx="164" cy="242" r="5"/>
+        <circle class="boise-ring" cx="244" cy="258" r="16"/>
+        <circle class="boise-dot" cx="244" cy="258" r="8"/>
+        <text class="map-city" x="260" y="246">Boise</text>
+        <text class="map-town" x="115" y="118">Baker City</text>
+        <text class="map-town" x="264" y="108">McCall</text>
+        <text class="map-town" x="449" y="402" text-anchor="middle">Burley</text>
+        <text class="map-town" x="226" y="318">Murphy</text>
+        <text class="map-town" x="154" y="236" text-anchor="end">Adrian</text>
       </svg>
       <figcaption>Stylized map for illustration. Not to scale.</figcaption>
     </figure>
