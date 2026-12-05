@@ -470,3 +470,14 @@ html:not(.js) .sub-toggle { display: none; }
 
 .steps { margin: 0; padding: 0; }
 .prose .feature-list, .prose .tag-list { padding-left: 0; }
+
+/* Item list: single-column name tables flow as a multi-column grid */
+.item-group .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.item-group .table, .item-group .table tbody { display: block; width: 100%; }
+.item-group .table tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); padding: 6px 10px; }
+.item-group .table tbody tr { display: block; background: none; border: 0; }
+.item-group .table tbody tr:nth-child(even) { background: none; }
+.item-group .table tbody th { display: block; padding: 7px 8px; border: 0; font-weight: 400; color: var(--text, inherit); background: none; }
+.item-group .table tbody tr[hidden] { display: none; }
+.item-list + .btn-row { margin-top: 24px; }
+.item-filter-clear[hidden] { display: none; }
