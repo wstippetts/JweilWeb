@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the J. Weil Foodservice logo set (SVG + PNG) from Marcellus and Alex Brush (both SIL OFL).
+"""Build the J. Weil Foodservice logo set (SVG + PNG) from Marcellus (SIL OFL).
 
 Usage: python3 tools/build_logo.py
 Requires: python3-fonttools, librsvg2-bin (rsvg-convert)
@@ -36,7 +36,6 @@ def load_font(file):
 
 FONTS = {
     "serif": load_font("Marcellus-Regular.ttf"),    # J. WEIL / FOODSERVICE
-    "script": load_font("AlexBrush-Regular.ttf"),   # Pocahontas
 }
 CAP = FONTS["serif"]["cap"]
 
@@ -100,11 +99,10 @@ def arrowhead(tip, y, length, half):
             f"Q{tip - length * 0.45:.1f},{y + half * 0.35:.1f} {tip:.1f},{y:.1f} Z")
 
 
-def lockup(ink, shaft, show_city=True, bg=None, pad=40, pocahontas=False):
+def lockup(ink, shaft, show_city=True, bg=None, pad=40):
     """Primary stacked logo: J. WEIL / FOODSERVICE / arrow.
 
-    The arrow carries "BOISE · IDAHO" (show_city) or, with pocahontas=True, the
-    "Pocahontas / Foods USA Distributor" script as on the delivery trucks.
+    The arrow carries "BOISE · IDAHO" when show_city is set.
     """
     # Sizes, in px, from the truck lettering's proportions
     j_cap, weil_cap, food_cap = 118, 84, 96  # J is 1.32x its cap height once raised
@@ -142,24 +140,7 @@ def lockup(ink, shaft, show_city=True, bg=None, pad=40, pocahontas=False):
 
     parts = []
     bottom = ya + head_half
-    if pocahontas:
-        p_cap = 50
-        p_w = measure("Pocahontas", p_cap, font="script")
-        px0 = (width - p_w) / 2
-        p_base = ya + p_cap * 0.32  # shaft runs through the lower half of the script, like the truck
-        p_d, _ = text_path("Pocahontas", p_cap, px0, p_base, font="script")
-        sub = "Foods USA Distributor"
-        s_cap, s_skew = 15, 0.18
-        s_w = measure(sub, s_cap, 0.04, s_skew)
-        s_base = p_base + 12 + s_cap
-        s_d, _ = text_path(sub, s_cap, (width - s_w) / 2, s_base, 0.04, s_skew)
-        gap = 10
-        parts.append(f'<rect x="{shaft_x0:.1f}" y="{ya - shaft_t / 2:.1f}" width="{px0 - gap - shaft_x0:.1f}" height="{shaft_t}" fill="{shaft}"/>')
-        parts.append(f'<rect x="{px0 + p_w + gap:.1f}" y="{ya - shaft_t / 2:.1f}" width="{shaft_x1 - (px0 + p_w + gap):.1f}" height="{shaft_t}" fill="{shaft}"/>')
-        parts.append(text_el(p_d, shaft, 1.6))
-        parts.append(text_el(s_d, shaft, 0.4))
-        bottom = max(bottom, s_base + 4)
-    elif show_city:
+    if show_city:
         city_cap = 21
         city_track = 0.42
         city_w = measure("BOISE · IDAHO", city_cap, city_track)
@@ -262,9 +243,6 @@ def main():
     files = {
         "jweil-logo.svg": lockup(NAVY, RED),
         "jweil-logo-no-city.svg": lockup(NAVY, RED, show_city=False),
-        "jweil-logo-pocahontas.svg": lockup(NAVY, RED, pocahontas=True),
-        "jweil-logo-pocahontas-white.svg": lockup(WHITE, RED_ON_NAVY, pocahontas=True),
-        "jweil-logo-pocahontas-on-navy.svg": lockup(WHITE, RED_ON_NAVY, bg=NAVY, pocahontas=True),
         "jweil-logo-navy.svg": lockup(NAVY, NAVY),
         "jweil-logo-white.svg": lockup(WHITE, RED_ON_NAVY),
         "jweil-logo-on-navy.svg": lockup(WHITE, RED_ON_NAVY, bg=NAVY),
@@ -278,7 +256,7 @@ def main():
 
     png_dir = OUT / "png"
     png_dir.mkdir(exist_ok=True)
-    for name in ("jweil-logo", "jweil-logo-no-city", "jweil-logo-pocahontas", "jweil-logo-pocahontas-white", "jweil-logo-pocahontas-on-navy", "jweil-logo-navy", "jweil-logo-white", "jweil-logo-on-navy"):
+    for name in ("jweil-logo", "jweil-logo-no-city", "jweil-logo-navy", "jweil-logo-white", "jweil-logo-on-navy"):
         png(OUT / f"{name}.svg", png_dir / f"{name}-2000.png", width=2000)
         png(OUT / f"{name}.svg", png_dir / f"{name}-600.png", width=600)
     png(OUT / "jweil-mark.svg", png_dir / "jweil-mark-512.png", width=512)

@@ -8,8 +8,6 @@ Redrawn from the logo on the company's delivery truck (Facebook page photo, Aug 
 |---|---|
 | `jweil-logo.svg` | **Primary.** Navy + red on light backgrounds |
 | `jweil-logo-no-city.svg` | Primary without "BOISE · IDAHO" |
-| `jweil-logo-pocahontas.svg` | Truck version: "Pocahontas / Foods USA Distributor" on the arrow |
-| `jweil-logo-pocahontas-white.svg`, `-on-navy.svg` | Pocahontas version for photos and navy backgrounds |
 | `jweil-logo-navy.svg` | One color (navy). Embroidery, stamps, fax, single-color print |
 | `jweil-logo-white.svg` | Transparent, for photos or navy backgrounds |
 | `jweil-logo-on-navy.svg` | White logo on a navy panel |
@@ -31,10 +29,9 @@ Colors were sampled from the truck photo and corrected for shade. **Have the cli
 
 ## Typeface
 
-Marcellus (Astigmatic, SIL Open Font License, see `tools/fonts/OFL-Marcellus.txt`). "Pocahontas" is set in Alex Brush (TypeSETit, SIL OFL, `tools/fonts/OFL-AlexBrush.txt`). It's a free flared serif close to the Friz Quadrata–style truck lettering. In the logo files, the letters are outlines, so no font is needed to display them.
+Marcellus (Astigmatic, SIL Open Font License, see `tools/fonts/OFL-Marcellus.txt`). It's a free flared serif close to the Friz Quadrata–style truck lettering. In the logo files, the letters are outlines, so no font is needed to display them.
 
 ## Notes
 
-- Per Scott, J. Weil owns Pocahontas Foods, so the Pocahontas versions are J. Weil's own marks. Ask the client which version should be the primary logo.
 - Keep clear space around the logo of at least the height of the "W" in WEIL.
 - Don't stretch, recolor, add effects to, or re-typeset the logo.
