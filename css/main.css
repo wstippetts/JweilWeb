@@ -166,7 +166,7 @@ ul { margin: 0; padding: 0; }
 .why { border-left: 3px solid var(--red-on-navy); padding: 4px 0 4px 20px; }
 .why p { margin: 0; color: #dbe4f7; }
 .stats { list-style: none; display: grid; gap: 24px; margin-top: 56px; padding-top: 40px; border-top: 1px solid rgba(255, 255, 255, .22); }
-@media (min-width: 700px) { .stats { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 700px) { .stats { grid-template-columns: repeat(2, 1fr); max-width: 720px; } }
 .stat { text-align: center; }
 .stat-num { display: block; font-family: var(--font-head); font-size: clamp(2.8rem, 8vw, 4.2rem); line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
 .stat-label { display: block; margin-top: 10px; color: var(--sky); font-weight: 600; }
