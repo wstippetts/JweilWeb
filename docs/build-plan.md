@@ -1,4 +1,4 @@
-# J. Weil Foodservice – Build Plan (draft for approval)
+# J Weil Foodservice – Build Plan (draft for approval)
 
 Status: **awaiting Scott's approval**. Nothing gets built until this plan is approved.
 
@@ -22,7 +22,7 @@ Single brochure page with anchor-linked sections:
 1. **Hero**: the building photo, full-bleed. Headline, one-line value statement, and "Become a Customer" and "Call Us" buttons
 2. **Who We Serve**: restaurants, schools, healthcare, hospitality, catering and other operators *(confirm)*
 3. **What We Carry**: broadline categories as image cards: dry goods, frozen, refrigerated and dairy, produce, meat and seafood, paper and disposables, janitorial, smallwares *(confirm)*
-4. **Why J. Weil**: local ownership, reliable delivery, personal service, with placeholder stat counters *(numbers to be supplied)*
+4. **Why J Weil**: local ownership, reliable delivery, personal service, with placeholder stat counters *(numbers to be supplied)*
 5. **Service Area**: Boise and Treasure Valley map, plus a list of towns served *(confirm)*
 6. **About**: company story and heritage *(placeholder until the client supplies it)*
 7. **Contact**: form, address, phone, hours and an embedded map
@@ -45,7 +45,7 @@ Supporting pages: `/privacy`, `/accessibility`, `/thank-you`, and a custom `404`
 
 - **Colors:** blue and white. Exact blues to be confirmed from logo research, all checked for at least 4.5:1 text contrast
 - **Typography:** two families at most, both self-hosted rather than loaded from Google, which helps privacy and speed. A strong sans-serif for headings and a readable sans-serif for body text at 16 px or larger
-- **Logo:** text placeholder "J. WEIL & CO." styled like the building signage, until real logo files arrive
+- **Logo:** text placeholder "J WEIL & CO." styled like the building signage, until real logo files arrive
 - **Photos:** the 2 building photos, resized, converted to WebP/AVIF, with **location and camera data stripped**. Category images are stubbed with labeled placeholders until licensed stock or client photos are chosen
 
 ## 5. Contact form → leads@jweil.com
@@ -87,7 +87,7 @@ Supporting pages: `/privacy`, `/accessibility`, `/thank-you`, and a custom `404`
 
 Public research is in `research.md`. No logo or brand hex colors were found online.
 
-1. **Display name:** "J. Weil & Co." (signage), "J Weil Foodservice" (listings), or another variant? The FMCSA record also shows the legal name as Great Western Frozen Foods, DBA J Weil Foodservice.
+1. **Display name:** "J Weil & Co." (signage), "J Weil Foodservice" (listings), or another variant? The FMCSA record also shows the legal name as Great Western Frozen Foods, DBA J Weil Foodservice.
 2. **Heritage claim:** founded **1903** ("Idaho's oldest broadline foodservice distributor") or **1947** (BBB)? If it's 1903, that's the strongest headline the site could have.
 3. **Confirm details found:** phone (208) 377-0590, hours Mon–Fri 8–4:30, service area "Idaho and surrounding states" (which states?)
 4. **Customers and products:** use the researched lists (restaurants, schools, hospitals, nursing homes, day cares, and the public; dairy, produce, meat, seafood, frozen, international, Schwan's) as a draft for the client to review?

@@ -1,4 +1,4 @@
-# J. Weil Foodservice – Logo & brand basics
+# J Weil Foodservice – Logo & brand basics
 
 Redrawn from the logo on the company's delivery truck (Facebook page photo, Aug 2022). Rebuild with `python3 tools/build_logo.py`.
 
@@ -20,7 +20,7 @@ Redrawn from the logo on the company's delivery truck (Facebook page photo, Aug 
 
 | Name | Hex | Use | Contrast on white |
 |---|---|---|---|
-| J. Weil Navy | `#1B2F6B` | Lettering, arrowhead, fletching, primary UI color | 12.6 : 1 |
+| J Weil Navy | `#1B2F6B` | Lettering, arrowhead, fletching, primary UI color | 12.6 : 1 |
 | Arrow Red | `#A3323E` | Arrow shaft and accent only | 6.8 : 1 |
 | Arrow Red (on navy) | `#E05A66` | Red accent on navy backgrounds | – |
 | White | `#FFFFFF` | Background / reversed lettering | – |

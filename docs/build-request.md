@@ -1,4 +1,4 @@
-# DCS Technologies – Website Build Request: Jweil Foodservice
+# DCS Technologies – Website Build Request: J Weil Foodservice
 
 > **How to use:** Fill in every `[bracketed]` field you know in Section 1. Leave unknowns as `[TBD]`. Paste the whole document into the AI. The AI must finish discovery (Section 3) and get the tech's confirmation before it builds anything.
 
@@ -9,7 +9,7 @@
 | Field | Value |
 |---|---|
 | Requesting tech | Scott |
-| Client name | Jweil Foodservice |
+| Client name | J Weil Foodservice |
 | Client industry | Broadline foodservice distributor |
 | Client location / service area | 5907 W Clinton St, Boise, ID 83704 (per directory listings; confirm). Service area TBD |
 | Project type | New site – first website for the company |
@@ -21,7 +21,7 @@
 | Required pages | Single brochure page (sections), plus privacy policy, accessibility statement, thank-you, and 404 |
 | Required features | Contact form to leads@jweil.com (a forwarder); immersive, motion-aware UI |
 | Integrations | Google Analytics 4 and Search Console (TBD); Google Business Profile alignment |
-| Brand assets available | Logo redrawn from truck lettering (assets/brand). 2 building photos (assets/source-photos). Signage reads "J. WEIL & CO." |
+| Brand assets available | Logo redrawn from truck lettering (assets/brand). 2 building photos (assets/source-photos). Signage reads "J WEIL & CO." |
 | Content status | AI drafts; client approves |
 | Color scheme | Navy #1B2F6B + white, with red #A3323E accent (from truck logo; see assets/brand/README.md) |
 | Competitor or reference sites | [URLs the client likes or competes with] |

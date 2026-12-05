@@ -230,7 +230,7 @@ $body = "New website inquiry\n\n"
     . "--\nSent " . gmdate('Y-m-d H:i') . ' UTC from IP ' . ($_SERVER['REMOTE_ADDR'] ?? '?') . "\n";
 
 $headers = [
-    'From'         => 'Jweil Website <' . $from . '>',
+    'From'         => 'J Weil Website <' . $from . '>',
     'Reply-To'     => '=?UTF-8?B?' . base64_encode($name) . '?= <' . $email . '>',
     'MIME-Version' => '1.0',
     'Content-Type' => 'text/plain; charset=UTF-8',

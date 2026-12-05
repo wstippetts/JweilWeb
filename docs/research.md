@@ -1,4 +1,4 @@
-# J. Weil Foodservice – Public research (2026-11-26)
+# J Weil Foodservice – Public research (2026-11-26)
 
 Everything below comes from public listings. **The client must confirm it before it goes on the site.**
 
@@ -6,13 +6,13 @@ Everything below comes from public listings. **The client must confirm it before
 - No logo found online. jweil.com, Yellow Pages, Indeed, LinkedIn, Facebook and Manta block automated reads.
 - No brand hex values found. "Blue and white" comes from Scott/client.
 - **Need from client:** logo file (SVG/AI/EPS preferred) and any brand colors.
-- Building signage reads **"J. WEIL & CO."** in white serif-style capitals.
+- Building signage reads **"J WEIL & CO."** in white serif-style capitals.
 
 ## Business facts
 
 | Fact | Value | Confidence |
 |---|---|---|
-| Name variants | J Weil Foodservice Co · J. Weil Food Service · J. Weil & Co · Weil & Co Inc | **Client to choose** |
+| Name variants | J Weil Foodservice Co · J Weil Food Service · J Weil & Co · Weil & Co Inc | **Client to choose** |
 | Legal entity | FMCSA: Great Western Frozen Foods, DBA J Weil Foodservice (USDOT 12392) | Confirm |
 | Address | 5907 W Clinton St, Boise, ID 83704 | Confirmed (FMCSA, BBB, Nextdoor, Schwan's) |
 | Main phone | (208) 377-0590 | Confirmed (several sources) |

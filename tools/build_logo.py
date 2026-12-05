@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the J. Weil Foodservice logo set (SVG + PNG) from Marcellus (SIL OFL).
+"""Build the J Weil Foodservice logo set (SVG + PNG) from Marcellus (SIL OFL).
 
 Usage: python3 tools/build_logo.py
 Requires: python3-fonttools, librsvg2-bin (rsvg-convert)
@@ -35,7 +35,7 @@ def load_font(file):
 
 
 FONTS = {
-    "serif": load_font("Marcellus-Regular.ttf"),    # J. WEIL / FOODSERVICE
+    "serif": load_font("Marcellus-Regular.ttf"),    # J WEIL / FOODSERVICE
 }
 CAP = FONTS["serif"]["cap"]
 
@@ -44,7 +44,7 @@ def text_path(text, cap_px, x, baseline, tracking=0.0, skew=0.0, font="serif"):
     """Return (svg path d, width in px) for text set at a given cap height.
 
     tracking: extra space per letter, as a fraction of cap height.
-    skew: horizontal slant (0.2 = about 11 degrees), used for the italic "J. WEIL".
+    skew: horizontal slant (0.2 = about 11 degrees), used for the italic "J WEIL".
     """
     F = FONTS[font]
     gs = F["gs"]
@@ -100,7 +100,7 @@ def arrowhead(tip, y, length, half):
 
 
 def lockup(ink, shaft, show_city=True, bg=None, pad=40):
-    """Primary stacked logo: J. WEIL / FOODSERVICE / arrow.
+    """Primary stacked logo: J WEIL / FOODSERVICE / arrow.
 
     The arrow carries "BOISE · IDAHO" when show_city is set.
     """
@@ -225,8 +225,8 @@ def favicon(bg, ink):
 
 def svg(w, h, bg_rect, body):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h:.0f}" '
-            f'width="{w:.0f}" height="{h:.0f}" role="img" aria-label="J. Weil Foodservice">\n'
-            f'  <title>J. Weil Foodservice</title>\n  {bg_rect}\n  {body}\n</svg>\n')
+            f'width="{w:.0f}" height="{h:.0f}" role="img" aria-label="J Weil Foodservice">\n'
+            f'  <title>J Weil Foodservice</title>\n  {bg_rect}\n  {body}\n</svg>\n')
 
 
 def png(svg_file, png_file, width=None, height=None):

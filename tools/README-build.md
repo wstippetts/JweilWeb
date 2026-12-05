@@ -57,7 +57,7 @@ Never edit text between markers by hand; edit the template and re-run the script
 ## Adding a page
 
     powershell -NoProfile -ExecutionPolicy Bypass -File tools\new-page.ps1 `
-      -Slug who-we-serve/schools -Title "School Food Distributor in Idaho and Oregon | Jweil" `
+      -Slug who-we-serve/schools -Title "School Food Distributor in Idaho and Oregon | J Weil" `
       -H1 "Food distribution for schools" -Description "..." -Label "Schools"
 
 It creates `<slug>/index.html` with head, canonical, OG tags, favicons, skip link, chrome markers, breadcrumb, hero with H1, a `<!-- stub -->` block, and a filled-in BreadcrumbList. Ancestors in the breadcrumb are the title-cased directory names ("Who We Serve"). Then:
