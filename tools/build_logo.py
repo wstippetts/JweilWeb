@@ -105,7 +105,7 @@ def lockup(ink, shaft, show_city=True, bg=None, pad=40):
     The arrow carries "BOISE · IDAHO" when show_city is set.
     """
     # Sizes, in px, from the truck lettering's proportions
-    j_cap, weil_cap, food_cap = 118, 105, 96  # J is 1.32x its cap height once raised
+    j_cap, weil_cap, food_cap = 118, 84, 96  # J is 1.32x its cap height once raised
     food_track = 0.06
     food_w = measure("FOODSERVICE", food_cap, food_track)
     width = food_w + pad * 2
