@@ -19,6 +19,7 @@
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 
+<!-- chrome:header:start -->
 <header class="site-header" id="top">
   <div class="container header-inner">
     <a class="brand" href="./" aria-label="Jweil Foodservice, home">
@@ -27,21 +28,50 @@
     </a>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
-        <li><a href="./#who" data-section="who">Who We Serve</a></li>
-        <li><a href="./#carry" data-section="carry">What We Carry</a></li>
-        <li><a href="./#why" data-section="why">Why Jweil</a></li>
-        <li><a href="./#area" data-section="area">Service Area</a></li>
-        <li><a href="./#about" data-section="about">About</a></li>
-        <li><a href="./#contact" data-section="contact">Contact</a></li>
+        <li class="has-sub">
+          <a href="products/">Products</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-products"><span class="sr-only">Show Products submenu</span></button>
+          <div class="sub sub--wide" id="sub-products">
+            <ul>
+              <li><a href="products/dry-goods/">Dry Goods</a></li>
+              <li><a href="products/frozen/">Frozen</a></li>
+              <li><a href="products/refrigerated-dairy/">Refrigerated and Dairy</a></li>
+              <li><a href="products/produce/">Produce</a></li>
+              <li><a href="products/meat-seafood/">Meat and Seafood</a></li>
+              <li><a href="products/beverages/">Beverages</a></li>
+              <li><a href="products/international/">International</a></li>
+              <li><a href="products/paper-disposables/">Paper and Disposables</a></li>
+              <li class="sub-all"><a href="products/">All products</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="has-sub">
+          <a href="who-we-serve/">Who We Serve</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-who"><span class="sr-only">Show Who We Serve submenu</span></button>
+          <div class="sub" id="sub-who">
+            <ul>
+              <li><a href="who-we-serve/restaurants/">Restaurants</a></li>
+              <li><a href="who-we-serve/schools/">Schools</a></li>
+              <li><a href="who-we-serve/healthcare-senior-living/">Healthcare and Senior Living</a></li>
+              <li><a href="who-we-serve/day-cares/">Day Cares</a></li>
+              <li class="sub-all"><a href="who-we-serve/">All customers we serve</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="service-area/">Service Area</a></li>
+        <li><a href="about/">About</a></li>
+        <li><a href="faq/">FAQ</a></li>
       </ul>
     </nav>
-    <a class="btn btn--accent btn--header" href="./#contact">Become a Customer</a>
+    <a class="header-phone" href="tel:+12083770590"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-phone"/></svg><span class="sr-only">Call </span>(208) 377-0590</a>
+    <a class="btn btn--accent btn--header" href="become-a-customer/">Become a Customer</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-toggle-bars" aria-hidden="true"></span>
       <span class="sr-only">Menu</span>
     </button>
   </div>
 </header>
+<!-- chrome:header:end -->
 
 <main id="main">
 <div class="container">
@@ -77,28 +107,49 @@ Jweil Foodservice, 5907 W Clinton St, Boise, ID 83704
 </div>
 </main>
 
+<!-- chrome:footer:start -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="footer-brand">
+    <div class="footer-col footer-brand">
       <img class="logo-footer" src="assets/brand/jweil-logo-white.svg" width="1018" height="441" alt="Jweil Foodservice" loading="lazy">
-    </div>
-    <div class="footer-col">
-      <h2 class="footer-h">Jweil Foodservice</h2>
       <address>
         5907 W Clinton St<br>
         Boise, ID 83704
       </address>
       <p><a href="tel:+12083770590">(208) 377-0590</a></p>
+      <p><a href="mailto:leads@jweil.com">leads@jweil.com</a></p>
       <p>Mon to Fri, 8:00 AM to 4:30 PM</p>
     </div>
-    <nav class="footer-col" aria-label="Footer">
-      <h2 class="footer-h">Explore</h2>
+    <nav class="footer-col" aria-label="Footer: Products">
+      <h2 class="footer-h">Products</h2>
       <ul>
-        <li><a href="./#who">Who We Serve</a></li>
-        <li><a href="./#carry">What We Carry</a></li>
-        <li><a href="./#area">Service Area</a></li>
-        <li><a href="./#about">About</a></li>
-        <li><a href="./#contact">Contact</a></li>
+        <li><a href="products/dry-goods/">Dry Goods</a></li>
+        <li><a href="products/frozen/">Frozen</a></li>
+        <li><a href="products/refrigerated-dairy/">Refrigerated and Dairy</a></li>
+        <li><a href="products/produce/">Produce</a></li>
+        <li><a href="products/meat-seafood/">Meat and Seafood</a></li>
+        <li><a href="products/beverages/">Beverages</a></li>
+        <li><a href="products/international/">International</a></li>
+        <li><a href="products/paper-disposables/">Paper and Disposables</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Footer: Who We Serve">
+      <h2 class="footer-h">Who We Serve</h2>
+      <ul>
+        <li><a href="who-we-serve/restaurants/">Restaurants</a></li>
+        <li><a href="who-we-serve/schools/">Schools</a></li>
+        <li><a href="who-we-serve/healthcare-senior-living/">Healthcare and Senior Living</a></li>
+        <li><a href="who-we-serve/day-cares/">Day Cares</a></li>
+        <li><a href="service-area/">Service Area</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Footer: Company">
+      <h2 class="footer-h">Company</h2>
+      <ul>
+        <li><a href="about/">About</a></li>
+        <li><a href="faq/">FAQ</a></li>
+        <li><a href="become-a-customer/">Become a Customer</a></li>
+        <li><a href="products/">All Products</a></li>
       </ul>
     </nav>
   </div>
@@ -110,6 +161,14 @@ Jweil Foodservice, 5907 W Clinton St, Boise, ID 83704
     </ul>
   </div>
 </footer>
+<!-- chrome:footer:end -->
+
+<!-- chrome:bottombar:start -->
+<div class="bottom-bar">
+  <a class="btn btn--ghost-dark" href="tel:+12083770590"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-phone"/></svg>Call</a>
+  <a class="btn btn--accent" href="become-a-customer/">Become a Customer</a>
+</div>
+<!-- chrome:bottombar:end -->
 
 <script src="js/main.js" defer></script>
 </body>

@@ -1,0 +1,51 @@
+<header class="site-header{{hero}}" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="{{home}}" aria-label="Jweil Foodservice, home">
+      <img class="logo logo--light" src="{{root}}assets/brand/jweil-logo-white.svg" width="1018" height="441" alt="Jweil Foodservice, Boise, Idaho">
+      <img class="logo logo--dark" src="{{root}}assets/brand/jweil-logo.svg" width="1018" height="441" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li class="has-sub">
+          <a href="{{root}}products/"{{cur:products/}}>Products</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-products"><span class="sr-only">Show Products submenu</span></button>
+          <div class="sub sub--wide" id="sub-products">
+            <ul>
+              <li><a href="{{root}}products/dry-goods/"{{cur:products/dry-goods/}}>Dry Goods</a></li>
+              <li><a href="{{root}}products/frozen/"{{cur:products/frozen/}}>Frozen</a></li>
+              <li><a href="{{root}}products/refrigerated-dairy/"{{cur:products/refrigerated-dairy/}}>Refrigerated and Dairy</a></li>
+              <li><a href="{{root}}products/produce/"{{cur:products/produce/}}>Produce</a></li>
+              <li><a href="{{root}}products/meat-seafood/"{{cur:products/meat-seafood/}}>Meat and Seafood</a></li>
+              <li><a href="{{root}}products/beverages/"{{cur:products/beverages/}}>Beverages</a></li>
+              <li><a href="{{root}}products/international/"{{cur:products/international/}}>International</a></li>
+              <li><a href="{{root}}products/paper-disposables/"{{cur:products/paper-disposables/}}>Paper and Disposables</a></li>
+              <li class="sub-all"><a href="{{root}}products/">All products</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="has-sub">
+          <a href="{{root}}who-we-serve/"{{cur:who-we-serve/}}>Who We Serve</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-who"><span class="sr-only">Show Who We Serve submenu</span></button>
+          <div class="sub" id="sub-who">
+            <ul>
+              <li><a href="{{root}}who-we-serve/restaurants/"{{cur:who-we-serve/restaurants/}}>Restaurants</a></li>
+              <li><a href="{{root}}who-we-serve/schools/"{{cur:who-we-serve/schools/}}>Schools</a></li>
+              <li><a href="{{root}}who-we-serve/healthcare-senior-living/"{{cur:who-we-serve/healthcare-senior-living/}}>Healthcare and Senior Living</a></li>
+              <li><a href="{{root}}who-we-serve/day-cares/"{{cur:who-we-serve/day-cares/}}>Day Cares</a></li>
+              <li class="sub-all"><a href="{{root}}who-we-serve/">All customers we serve</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="{{root}}service-area/"{{cur:service-area/}}>Service Area</a></li>
+        <li><a href="{{root}}about/"{{cur:about/}}>About</a></li>
+        <li><a href="{{root}}faq/"{{cur:faq/}}>FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="header-phone" href="tel:+12083770590"><svg class="icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/icons.svg#i-phone"/></svg><span class="sr-only">Call </span>(208) 377-0590</a>
+    <a class="btn btn--accent btn--header" href="{{root}}become-a-customer/"{{cur:become-a-customer/}}>Become a Customer</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle-bars" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+  </div>
+</header>

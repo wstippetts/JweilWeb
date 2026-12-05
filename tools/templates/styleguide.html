@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style guide (not part of the shipped site)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../css/main.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<main id="main">
+
+<section class="page-hero page-hero--image">
+  <img class="page-hero-img" src="../../assets/img/hero-800.webp" width="800" height="450" alt="">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+      <li><a href="#">Home</a></li><li><a href="#">Products</a></li><li aria-current="page">Dry Goods</li>
+    </ol></nav>
+    <h1>.page-hero with breadcrumb and optional image</h1>
+    <p class="lead">Lead paragraph for the interior page hero. One sentence, written for the page.</p>
+    <div class="btn-row"><a class="btn btn--accent btn--lg" href="#">Become a Customer</a><a class="btn btn--ghost btn--lg" href="#">Call (208) 377-0590</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-head"><p class="eyebrow">.card-grid .card--link</p><h2>Category and segment cards</h2></header>
+    <ul class="card-grid card-grid--3">
+      <li class="card card--link"><svg class="card-icon" aria-hidden="true" focusable="false"><use href="../../assets/icons.svg#i-restaurant"/></svg><h3><a href="#">Restaurants</a></h3><p>Short benefit sentence for the card.</p><span class="card-more" aria-hidden="true">Learn more</span></li>
+      <li class="card card--link"><svg class="card-icon" aria-hidden="true" focusable="false"><use href="../../assets/icons.svg#i-school"/></svg><h3><a href="#">Schools</a></h3><p>Short benefit sentence for the card.</p><span class="card-more" aria-hidden="true">Learn more</span></li>
+      <li class="card card--link"><svg class="card-icon" aria-hidden="true" focusable="false"><use href="../../assets/icons.svg#i-daycare"/></svg><h3><a href="#">Day cares</a></h3><p>Short benefit sentence for the card.</p><span class="card-more" aria-hidden="true">Learn more</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <header class="section-head"><p class="eyebrow">.card-grid .product--link</p><h2>Category tiles</h2></header>
+    <ul class="card-grid card-grid--4">
+      <li class="product product--link"><div class="product-art" aria-hidden="true"><svg focusable="false"><use href="../../assets/icons.svg#i-frozen"/></svg></div><h3><a href="#">Frozen</a></h3><p>One-line scope of the category.</p></li>
+      <li class="product product--link"><div class="product-art" aria-hidden="true"><svg focusable="false"><use href="../../assets/icons.svg#i-produce"/></svg></div><h3><a href="#">Produce</a></h3><p>One-line scope of the category.</p></li>
+      <li class="product product--link"><div class="product-art" aria-hidden="true"><svg focusable="false"><use href="../../assets/icons.svg#i-drink"/></svg></div><h3><a href="#">Beverages</a></h3><p>One-line scope of the category.</p></li>
+      <li class="product product--link"><div class="product-art" aria-hidden="true"><svg focusable="false"><use href="../../assets/icons.svg#i-paper"/></svg></div><h3><a href="#">Paper and Disposables</a></h3><p>One-line scope of the category.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split">
+      <div class="prose">
+        <p class="eyebrow">.split + .feature-list + .callout + .badge + .tag-list</p>
+        <h2>Text beside media</h2>
+        <p>Body copy sits in <code>.prose</code>. The media column is a <code>figure.split-media</code>; add <code>.split--reverse</code> to flip it on wide screens.</p>
+        <p><span class="badge">Since 1903</span></p>
+        <ul class="feature-list">
+          <li><strong>Feature title</strong><span>One line that proves the point.</span></li>
+          <li><strong>Another feature</strong><span>Another supporting line.</span></li>
+        </ul>
+        <div class="callout"><span class="callout-title">Good to know</span><p>A callout for a note the reader should not miss.</p></div>
+        <div class="callout callout--accent"><span class="callout-title">Please confirm</span><p>Accent variant.</p></div>
+        <ul class="tag-list"><li>Boise</li><li>McCall</li><li><a href="#">Linked tag</a></li></ul>
+      </div>
+      <figure class="split-media"><img src="../../assets/img/hero-800.webp" width="800" height="450" alt="Descriptive alt text for the image"><figcaption>Optional caption.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <header class="section-head"><p class="eyebrow">.steps</p><h2>Numbered process</h2></header>
+    <ol class="steps">
+      <li><h3>Tell us about you</h3><p>Short description of the step.</p></li>
+      <li><h3>We follow up</h3><p>Short description of the step.</p></li>
+      <li><h3>Start ordering</h3><p>Short description of the step.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-head"><p class="eyebrow">.faq</p><h2>Questions</h2></header>
+    <div class="faq">
+      <details><summary>How do I open an account?</summary><div class="faq-body"><p>First sentence answers the question.</p></div></details>
+      <details open><summary>An open item</summary><div class="faq-body"><p>Answer text.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <header class="section-head"><p class="eyebrow">.item-list + .table-wrap</p><h2>Item list with filter</h2></header>
+    <div class="item-list">
+      <div class="item-filter">
+        <label for="sg-filter">Filter this list</label>
+        <div class="item-filter-row">
+          <input class="item-filter-input" id="sg-filter" type="search" autocomplete="off">
+          <button class="btn btn--primary btn--small item-filter-clear" type="button" hidden>Clear filter</button>
+        </div>
+        <p class="item-filter-status" role="status" aria-live="polite"></p>
+      </div>
+      <details class="item-group" open>
+        <summary><h3 class="item-group-title">Group name</h3><span class="item-count">2 items</span></summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Group name items">
+          <table class="table table--stack">
+            <caption class="sr-only">Group name items</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Description</th><th scope="col">Pack</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Sample item one</th><td data-label="Description">Placeholder description</td><td data-label="Pack">Pack size</td></tr>
+              <tr><th scope="row">Sample item two</th><td data-label="Description">Another description</td><td data-label="Pack">Pack size</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="item-group">
+        <summary><h3 class="item-group-title">Second group</h3><span class="item-count">1 item</span></summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Second group items">
+          <table class="table table--stack">
+            <caption class="sr-only">Second group items</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Description</th><th scope="col">Pack</th></tr></thead>
+            <tbody><tr><th scope="row">Sample item three</th><td data-label="Description">Placeholder</td><td data-label="Pack">Pack size</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="container cta-band-inner">
+    <div class="cta-band-text"><h2 id="cta-title">.cta-band</h2><p>Closing conversion block.</p></div>
+    <div class="btn-row"><a class="btn btn--accent btn--lg" href="#">Become a Customer</a><a class="btn btn--ghost btn--lg" href="#">Call</a></div>
+  </div>
+</section>
+</main>
+<script src="../../js/main.js" defer></script>
+</body>
+</html>

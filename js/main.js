@@ -29,33 +29,47 @@
     nav.addEventListener('click', function (e) {
       if (e.target.closest('a')) setMenu(false);
     });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-        setMenu(false);
-        toggle.focus();
-      }
+  }
+
+  /* Submenus: disclosure buttons next to the Products and Who We Serve links */
+  var subItems = Array.prototype.slice.call(document.querySelectorAll('.has-sub'));
+  function setSub(li, open) {
+    var btn = li.querySelector('.sub-toggle');
+    li.classList.toggle('is-open', open);
+    if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  function closeSubs(except) {
+    subItems.forEach(function (li) { if (li !== except) setSub(li, false); });
+  }
+  subItems.forEach(function (li) {
+    var btn = li.querySelector('.sub-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var open = !li.classList.contains('is-open');
+      closeSubs(li);
+      setSub(li, open);
     });
-  }
-
-  /* Active section highlight */
-  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'))
-    .filter(function (s) { return document.querySelector('.nav-list a[data-section="' + s.id + '"]'); });
-  if (sections.length && hasIO) {
-    var setActive = function (id) {
-      var links = document.querySelectorAll('.nav-list a[data-section]');
-      Array.prototype.forEach.call(links, function (a) {
-        if (a.getAttribute('data-section') === id) a.setAttribute('aria-current', 'true');
-        else a.removeAttribute('aria-current');
-      });
-    };
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    sections.forEach(function (s) { spy.observe(s); });
-    var hero = document.getElementById('hero');
-    if (hero) new IntersectionObserver(function (en) { if (en[0].isIntersecting) setActive(''); }, { rootMargin: '-45% 0px -50% 0px' }).observe(hero);
-  }
-
+    li.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !li.contains(e.relatedTarget)) setSub(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.has-sub')) closeSubs(null);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var openLi = document.querySelector('.has-sub.is-open');
+    if (openLi) {
+      var focusInside = openLi.contains(document.activeElement);
+      setSub(openLi, false);
+      if (focusInside) openLi.querySelector('.sub-toggle').focus();
+      return;
+    }
+    if (toggle && toggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
   /* Reveals, count-up */
   var counters = document.querySelectorAll('[data-count-to]');
   function runCount(el) {
@@ -116,20 +130,60 @@
     update();
   }
 
-  /* Contact form */
+  /* Item list filter (progressive enhancement; the markup is hidden without JS) */
+  Array.prototype.forEach.call(document.querySelectorAll('.item-list'), function (list) {
+    var input = list.querySelector('.item-filter-input');
+    if (!input) return;
+    var statusEl = list.querySelector('.item-filter-status');
+    var clearBtn = list.querySelector('.item-filter-clear');
+    var groups = Array.prototype.slice.call(list.querySelectorAll('.item-group'));
+    var rows = Array.prototype.slice.call(list.querySelectorAll('.item-group tbody tr'));
+    var wasOpen = groups.map(function (g) { return g.open; });
+    var filtering = false;
+    function apply() {
+      var q = input.value.trim().toLowerCase();
+      var terms = q ? q.split(/\s+/) : [];
+      var shown = 0;
+      if (terms.length && !filtering) { wasOpen = groups.map(function (g) { return g.open; }); }
+      filtering = terms.length > 0;
+      rows.forEach(function (r) {
+        var txt = r.textContent.toLowerCase();
+        var ok = terms.every(function (t) { return txt.indexOf(t) !== -1; });
+        r.hidden = !ok;
+        if (ok) shown++;
+      });
+      groups.forEach(function (g, i) {
+        var any = g.querySelector('tbody tr:not([hidden])');
+        g.hidden = !any;
+        if (filtering) g.open = !!any; else g.open = wasOpen[i];
+      });
+      if (clearBtn) clearBtn.hidden = !terms.length;
+      if (statusEl) statusEl.textContent = terms.length ? (shown + ' of ' + rows.length + ' items shown') : '';
+    }
+    input.addEventListener('input', apply);
+    if (clearBtn) clearBtn.addEventListener('click', function () { input.value = ''; apply(); input.focus(); });
+  });
+
+  /* Print: open every accordion so the whole list prints */
+  window.addEventListener('beforeprint', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('details'), function (d) { d.open = true; });
+  });
+
+  /* Contact form (lives on /become-a-customer/; URLs come from data attributes so relative paths work at any depth) */
   var form = document.getElementById('contact-form');
   if (!form) return;
   var banner = document.getElementById('form-error');
   var status = document.getElementById('form-status');
   var tsField = form.elements.ts;
+  var tokenUrl = form.getAttribute('data-token-url') || 'contact.php?token=1';
+  var thankYouUrl = form.getAttribute('data-thank-you-url') || 'thank-you.html';
 
   if (/[?&]error=1(&|$)/.test(location.search) && banner) banner.hidden = false;
 
-  fetch('contact.php?token=1', { headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
+  fetch(tokenUrl, { headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
     .then(function (r) { return r.json(); })
     .then(function (d) { if (d && d.ts && tsField) tsField.value = d.ts; })
     .catch(function () {});
-
   function clearErrors() {
     Array.prototype.forEach.call(form.querySelectorAll('.field-error'), function (p) { p.textContent = ''; });
     Array.prototype.forEach.call(form.querySelectorAll('[aria-invalid]'), function (i) { i.removeAttribute('aria-invalid'); });
@@ -173,7 +227,7 @@
       headers: { 'X-Requested-With': 'fetch', 'Accept': 'application/json' },
       credentials: 'same-origin'
     }).then(function (r) { return r.json(); }).then(function (d) {
-      if (d && d.ok) { window.location.href = 'thank-you.html'; return; }
+      if (d && d.ok) { window.location.href = thankYouUrl; return; }
       btn.disabled = false;
       status.textContent = '';
       if (d && d.errors && showErrors(d.errors)) { status.textContent = 'Please fix the highlighted fields.'; }

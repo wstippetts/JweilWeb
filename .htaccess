@@ -1,6 +1,7 @@
 # J. Weil Foodservice - Apache config (DirectAdmin shared hosting)
 
 Options -Indexes
+DirectoryIndex index.html index.php
 ServerSignature Off
 
 # ---- HTTPS + canonical host (https://jweil.com) ------------------------
@@ -10,11 +11,15 @@ RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://jweil.com%{REQUEST_URI} [L,R=301]
 
+# Pages are directories (/products/frozen/index.html); send /index.html URLs to the directory URL
+RewriteCond %{THE_REQUEST} \s/+(.*?/)?index\.html[\s?]
+RewriteRule ^ /%1 [R=301,L]
+
 # Block dotfiles (except /.well-known for Let's Encrypt), config, docs, tooling, source photos
 RewriteRule (^|/)\.(?!well-known/) - [F,L]
 RewriteRule ^(docs|tools|assets/source-photos)(/|$) - [F,L]
 RewriteRule (^|/)config(\.example)?\.php$ - [F,L]
-RewriteRule \.(md|log|ini|sh|bak|sql|yml|yaml)$ - [F,L]
+RewriteRule \.(md|log|ini|sh|bak|sql|yml|yaml|ps1)$ - [F,L]
 </IfModule>
 
 # ---- Security headers ---------------------------------------------------
@@ -31,7 +36,7 @@ Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), 
 </IfModule>
 
 # ---- Hidden files (fallback if mod_rewrite rules are unavailable) -------
-<FilesMatch "(^\.|^config(\.example)?\.php$|\.(md|log|ini|sh|bak|sql|yml|yaml)$)">
+<FilesMatch "(^\.|^config(\.example)?\.php$|\.(md|log|ini|sh|bak|sql|yml|yaml|ps1)$)">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>

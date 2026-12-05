@@ -33,6 +33,13 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://jweil.com/#website",
+      "url": "https://jweil.com/",
+      "name": "Jweil Foodservice",
+      "publisher": { "@id": "https://jweil.com/#organization" }
+    },
+    {
       "@type": "Organization",
       "@id": "https://jweil.com/#organization",
       "name": "Jweil Foodservice",
@@ -41,7 +48,6 @@
       "foundingDate": "1903",
       "telephone": "+1-208-377-0590",
       "email": "leads@jweil.com"
-
     },
     {
       "@type": "LocalBusiness",
@@ -73,10 +79,16 @@
       "areaServed": [
         { "@type": "State", "name": "Idaho" },
         { "@type": "State", "name": "Oregon" },
-        { "@type": "City", "name": "Baker City, Oregon" },
+        { "@type": "City", "name": "Boise, Idaho" },
         { "@type": "City", "name": "McCall, Idaho" },
+        { "@type": "City", "name": "Cascade, Idaho" },
+        { "@type": "City", "name": "Emmett, Idaho" },
+        { "@type": "City", "name": "Mountain Home, Idaho" },
         { "@type": "City", "name": "Murphy, Idaho" },
+        { "@type": "City", "name": "Twin Falls, Idaho" },
         { "@type": "City", "name": "Burley, Idaho" },
+        { "@type": "City", "name": "Baker City, Oregon" },
+        { "@type": "City", "name": "Ontario, Oregon" },
         { "@type": "City", "name": "Adrian, Oregon" }
       ],
       "parentOrganization": { "@id": "https://jweil.com/#organization" }
@@ -88,6 +100,7 @@
 <body class="home">
 <a class="skip-link" href="#main">Skip to main content</a>
 
+<!-- chrome:header:start -->
 <header class="site-header site-header--hero" id="top">
   <div class="container header-inner">
     <a class="brand" href="./" aria-label="Jweil Foodservice, home">
@@ -96,21 +109,50 @@
     </a>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
-        <li><a href="./#who" data-section="who">Who We Serve</a></li>
-        <li><a href="./#carry" data-section="carry">What We Carry</a></li>
-        <li><a href="./#why" data-section="why">Why Jweil</a></li>
-        <li><a href="./#area" data-section="area">Service Area</a></li>
-        <li><a href="./#about" data-section="about">About</a></li>
-        <li><a href="./#contact" data-section="contact">Contact</a></li>
+        <li class="has-sub">
+          <a href="products/">Products</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-products"><span class="sr-only">Show Products submenu</span></button>
+          <div class="sub sub--wide" id="sub-products">
+            <ul>
+              <li><a href="products/dry-goods/">Dry Goods</a></li>
+              <li><a href="products/frozen/">Frozen</a></li>
+              <li><a href="products/refrigerated-dairy/">Refrigerated and Dairy</a></li>
+              <li><a href="products/produce/">Produce</a></li>
+              <li><a href="products/meat-seafood/">Meat and Seafood</a></li>
+              <li><a href="products/beverages/">Beverages</a></li>
+              <li><a href="products/international/">International</a></li>
+              <li><a href="products/paper-disposables/">Paper and Disposables</a></li>
+              <li class="sub-all"><a href="products/">All products</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="has-sub">
+          <a href="who-we-serve/">Who We Serve</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-who"><span class="sr-only">Show Who We Serve submenu</span></button>
+          <div class="sub" id="sub-who">
+            <ul>
+              <li><a href="who-we-serve/restaurants/">Restaurants</a></li>
+              <li><a href="who-we-serve/schools/">Schools</a></li>
+              <li><a href="who-we-serve/healthcare-senior-living/">Healthcare and Senior Living</a></li>
+              <li><a href="who-we-serve/day-cares/">Day Cares</a></li>
+              <li class="sub-all"><a href="who-we-serve/">All customers we serve</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="service-area/">Service Area</a></li>
+        <li><a href="about/">About</a></li>
+        <li><a href="faq/">FAQ</a></li>
       </ul>
     </nav>
-    <a class="btn btn--accent btn--header" href="./#contact">Become a Customer</a>
+    <a class="header-phone" href="tel:+12083770590"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-phone"/></svg><span class="sr-only">Call </span>(208) 377-0590</a>
+    <a class="btn btn--accent btn--header" href="become-a-customer/">Become a Customer</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-toggle-bars" aria-hidden="true"></span>
       <span class="sr-only">Menu</span>
     </button>
   </div>
 </header>
+<!-- chrome:header:end -->
 
 <main id="main">
 
@@ -126,7 +168,7 @@
     <h1 id="hero-title">Idaho's oldest broadline foodservice distributor</h1>
     <p class="hero-lead">Dependable wholesale food and supplies, delivered to kitchens across Idaho and Oregon by a local team that knows your business.</p>
     <div class="btn-row">
-      <a class="btn btn--accent btn--lg" href="#contact">Become a Customer</a>
+      <a class="btn btn--accent btn--lg" href="become-a-customer/">Become a Customer</a>
       <a class="btn btn--ghost btn--lg" href="tel:+12083770590">Call (208) 377-0590</a>
     </div>
   </div>
@@ -140,38 +182,33 @@
       <h2 id="who-title">Supplying the kitchens that feed our communities</h2>
       <p class="section-lead">From a single-location restaurant to a school district, we supply foodservice operators of every size.</p>
     </header>
-    <ul class="grid grid--3 cards-plain">
-      <li class="card reveal">
-        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#i-restaurant"/></svg>
-        <h3>Restaurants</h3>
+    <ul class="card-grid card-grid--4">
+      <li class="card card--link reveal">
+        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-restaurant"/></svg>
+        <h3><a href="who-we-serve/restaurants/">Restaurants</a></h3>
         <p>Full-line supply for independent restaurants and local operators who need steady, on-time deliveries.</p>
+        <span class="card-more" aria-hidden="true">Restaurant supply</span>
       </li>
-      <li class="card reveal">
-        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#i-school"/></svg>
-        <h3>Schools</h3>
+      <li class="card card--link reveal">
+        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-school"/></svg>
+        <h3><a href="who-we-serve/schools/">Schools</a></h3>
         <p>Food and supplies for school kitchens and districts, with the consistency school menus depend on.</p>
+        <span class="card-more" aria-hidden="true">School supply</span>
       </li>
-      <li class="card reveal">
-        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#i-health"/></svg>
-        <h3>Hospitals and healthcare</h3>
-        <p>Reliable supply for hospital and healthcare kitchens where a missed delivery is not an option.</p>
+      <li class="card card--link reveal">
+        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-health"/></svg>
+        <h3><a href="who-we-serve/healthcare-senior-living/">Healthcare and senior living</a></h3>
+        <p>Reliable supply for hospital, nursing home and senior living kitchens that serve residents every day.</p>
+        <span class="card-more" aria-hidden="true">Healthcare supply</span>
       </li>
-      <li class="card reveal">
-        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#i-home"/></svg>
-        <h3>Nursing homes</h3>
-        <p>Products for senior living and nursing facilities that serve residents every day of the week.</p>
-      </li>
-      <li class="card reveal">
-        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#i-daycare"/></svg>
-        <h3>Day cares</h3>
+      <li class="card card--link reveal">
+        <svg class="card-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-daycare"/></svg>
+        <h3><a href="who-we-serve/day-cares/">Day cares</a></h3>
         <p>Right-sized orders for day cares and child care centers that need quality ingredients and snacks.</p>
-      </li>
-      <li class="card card--cta reveal">
-        <h3>Not on the list?</h3>
-        <p>We also work with caterers, hotels and other food operators, and we sell to the public. Ask us about your needs.</p>
-        <a class="link-arrow" href="#contact">Get in touch</a>
+        <span class="card-more" aria-hidden="true">Day care supply</span>
       </li>
     </ul>
+    <p class="reveal">Caterers, hotels and other food operators are welcome too. <a href="become-a-customer/">Tell us what you need</a> or see <a href="who-we-serve/">everyone we serve</a>.</p>
   </div>
 </section>
 
@@ -180,50 +217,51 @@
     <header class="section-head reveal">
       <p class="eyebrow">What We Carry</p>
       <h2 id="carry-title">A broad line, so one supplier covers the kitchen</h2>
-      <p class="section-lead">Everything from pantry staples to frozen and refrigerated goods. Ask us about specific products or brands you need.</p>
+      <p class="section-lead">Everything from pantry staples to frozen and refrigerated goods. Ask us about specific products you need.</p>
     </header>
-    <ul class="grid grid--4 product-grid">
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-dry"/></svg></div>
-        <h3>Dry Goods</h3>
+    <ul class="card-grid card-grid--4 product-grid">
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-dry"/></svg></div>
+        <h3><a href="products/dry-goods/">Dry Goods</a></h3>
         <p>Pantry staples, snacks and shelf-stable items.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-frozen"/></svg></div>
-        <h3>Frozen</h3>
-        <p>Frozen foods, desserts and ice cream, including Schwan's Food Service products.</p>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-frozen"/></svg></div>
+        <h3><a href="products/frozen/">Frozen</a></h3>
+        <p>Frozen foods, desserts and ice cream.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-fridge"/></svg></div>
-        <h3>Refrigerated</h3>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-fridge"/></svg></div>
+        <h3><a href="products/refrigerated-dairy/">Refrigerated and Dairy</a></h3>
         <p>Dairy and eggs for every menu.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-produce"/></svg></div>
-        <h3>Produce</h3>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-produce"/></svg></div>
+        <h3><a href="products/produce/">Produce</a></h3>
         <p>Fresh fruits and vegetables.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-meat"/></svg></div>
-        <h3>Meat and Seafood</h3>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-meat"/></svg></div>
+        <h3><a href="products/meat-seafood/">Meat and Seafood</a></h3>
         <p>Meat and seafood for restaurant and institutional menus.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-drink"/></svg></div>
-        <h3>Beverages</h3>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-drink"/></svg></div>
+        <h3><a href="products/beverages/">Beverages</a></h3>
         <p>Drinks for dining rooms, cafeterias and catering.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-globe"/></svg></div>
-        <h3>International</h3>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-globe"/></svg></div>
+        <h3><a href="products/international/">International</a></h3>
         <p>Asian and other international foods.</p>
       </li>
-      <li class="product reveal">
-        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="#i-paper"/></svg></div>
-        <h3>Paper Products</h3>
+      <li class="product product--link reveal">
+        <div class="product-art" aria-hidden="true"><svg focusable="false"><use href="assets/icons.svg#i-paper"/></svg></div>
+        <h3><a href="products/paper-disposables/">Paper and Disposables</a></h3>
         <p>Paper goods and disposables for service and takeout.</p>
       </li>
     </ul>
+    <p class="reveal"><a class="link-arrow" href="products/">See all products</a></p>
   </div>
 </section>
 
@@ -235,7 +273,7 @@
     </header>
     <ul class="grid grid--3 why-grid">
       <li class="why reveal">
-        <h3>Local ownership</h3>
+        <h3>Local ownership since 1903</h3>
         <p>We are based in Boise, and decisions are made here by people who live and work in the communities we serve.</p>
       </li>
       <li class="why reveal">
@@ -289,51 +327,52 @@
           </ul>
         </div>
       </div>
-      <p>Don't see your town? <a href="#contact">Ask us</a> or call <a href="tel:+12083770590">(208) 377-0590</a>.</p>
+      <p><a class="link-arrow" href="service-area/">See our full service area</a></p>
+      <p>Don't see your town? <a href="become-a-customer/">Ask us</a> or call <a href="tel:+12083770590">(208) 377-0590</a>.</p>
     </div>
-    <figure class="area-map reveal">
-      <svg class="map" viewBox="0 0 600 420" role="img" aria-labelledby="map-title map-desc" focusable="false">
-        <title id="map-title">Map of southern Idaho and eastern Oregon with Boise and the towns we serve</title>
-        <desc id="map-desc">Stylized map showing Oregon to the west and Idaho to the east. Lines connect Boise to Baker City and Ontario in the west, McCall and Cascade in the north, Mountain Home, Twin Falls and Burley in the southeast, and Adrian and Murphy nearby.</desc>
-        <defs>
-          <linearGradient id="g-or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7eefb"/><stop offset="1" stop-color="#d2dff5"/></linearGradient>
-          <linearGradient id="g-id" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d0dcf4"/><stop offset="1" stop-color="#b6c9ee"/></linearGradient>
-        </defs>
-        <path class="map-state map-state--mt" d="M431 0 L478 104 L516 157 L600 157 L600 0 Z"/>
-        <path class="map-state map-state--or" d="M0 0 L218 0 L212 45 L201 100 L176 179 L176 420 L0 420 Z"/>
-        <path class="map-state map-state--id" d="M218 0 L431 0 L478 104 L516 157 L600 157 L600 420 L176 420 L176 179 L201 100 L212 45 Z"/>
-        <text class="map-label" x="80" y="350" text-anchor="middle">OREGON</text>
-        <text class="map-label" x="470" y="250" text-anchor="middle">IDAHO</text>
-        <path class="route" pathLength="1" d="M244 258 C 215 245, 190 225, 171 209 C 150 190, 128 160, 105 127"/>
-        <path class="route" pathLength="1" d="M244 258 C 244 215, 262 190, 258 155 C 256 140, 254 125, 252 111"/>
-        <path class="route" pathLength="1" d="M244 258 C 262 282, 275 300, 287 310 S 305 322, 320 330 S 365 358, 392 374 S 430 380, 449 376"/>
-        <path class="route" pathLength="1" d="M244 258 C 235 275, 222 290, 214 300"/>
-        <path class="route" pathLength="1" d="M244 258 C 215 250, 190 245, 164 242"/>
-        <circle class="waypoint" cx="171" cy="209" r="4"/>
-        <circle class="waypoint" cx="258" cy="155" r="4"/>
-        <circle class="waypoint" cx="287" cy="310" r="4"/>
-        <circle class="waypoint" cx="392" cy="374" r="4"/>
-        <circle class="stop" cx="105" cy="127" r="6"/>
-        <circle class="stop" cx="252" cy="111" r="6"/>
-        <circle class="stop" cx="449" cy="376" r="6"/>
-        <circle class="stop" cx="214" cy="300" r="6"/>
-        <circle class="stop" cx="164" cy="242" r="6"/>
-        <circle class="boise-ring" cx="244" cy="258" r="16"/>
-        <circle class="boise-dot" cx="244" cy="258" r="9"/>
-        <text class="map-city" x="262" y="248">Boise</text>
-        <text class="map-town" x="116" y="120">Baker City</text>
-        <text class="map-town" x="266" y="108">McCall</text>
-        <text class="map-town" x="449" y="403" text-anchor="middle">Burley</text>
-        <text class="map-town" x="226" y="322">Murphy</text>
-        <text class="map-town" x="152" y="236" text-anchor="end">Adrian</text>
-        <text class="map-wp" x="161" y="205" text-anchor="end">Ontario</text>
-        <text class="map-wp" x="268" y="160">Cascade</text>
-        <text class="map-wp" x="297" y="304">Mountain Home</text>
-        <text class="map-wp" x="392" y="360" text-anchor="middle">Twin Falls</text>
-      </svg>
+      <figure class="area-map reveal">
+        <svg class="map" viewBox="0 0 600 420" role="img" aria-labelledby="map-title map-desc" focusable="false">
+          <title id="map-title">Map of southern Idaho and eastern Oregon with Boise and the towns we serve</title>
+          <desc id="map-desc">Stylized map showing Oregon to the west and Idaho to the east. Lines connect Boise to Baker City and Ontario in the west, McCall and Cascade in the north, Mountain Home, Twin Falls and Burley in the southeast, and Adrian and Murphy nearby.</desc>
+          <defs>
+            <linearGradient id="g-or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7eefb"/><stop offset="1" stop-color="#d2dff5"/></linearGradient>
+            <linearGradient id="g-id" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d0dcf4"/><stop offset="1" stop-color="#b6c9ee"/></linearGradient>
+          </defs>
+          <path class="map-state map-state--mt" d="M431 0 L478 104 L516 157 L600 157 L600 0 Z"/>
+          <path class="map-state map-state--or" d="M0 0 L218 0 L212 45 L201 100 L176 179 L176 420 L0 420 Z"/>
+          <path class="map-state map-state--id" d="M218 0 L431 0 L478 104 L516 157 L600 157 L600 420 L176 420 L176 179 L201 100 L212 45 Z"/>
+          <text class="map-label" x="80" y="350" text-anchor="middle">OREGON</text>
+          <text class="map-label" x="470" y="250" text-anchor="middle">IDAHO</text>
+          <path class="route" pathLength="1" d="M244 258 C 215 245, 190 225, 171 209 C 150 190, 128 160, 105 127"/>
+          <path class="route" pathLength="1" d="M244 258 C 244 215, 262 190, 258 155 C 256 140, 254 125, 252 111"/>
+          <path class="route" pathLength="1" d="M244 258 C 262 282, 275 300, 287 310 S 305 322, 320 330 S 365 358, 392 374 S 430 380, 449 376"/>
+          <path class="route" pathLength="1" d="M244 258 C 235 275, 222 290, 214 300"/>
+          <path class="route" pathLength="1" d="M244 258 C 215 250, 190 245, 164 242"/>
+          <circle class="waypoint" cx="171" cy="209" r="4"/>
+          <circle class="waypoint" cx="258" cy="155" r="4"/>
+          <circle class="waypoint" cx="287" cy="310" r="4"/>
+          <circle class="waypoint" cx="392" cy="374" r="4"/>
+          <circle class="stop" cx="105" cy="127" r="6"/>
+          <circle class="stop" cx="252" cy="111" r="6"/>
+          <circle class="stop" cx="449" cy="376" r="6"/>
+          <circle class="stop" cx="214" cy="300" r="6"/>
+          <circle class="stop" cx="164" cy="242" r="6"/>
+          <circle class="boise-ring" cx="244" cy="258" r="16"/>
+          <circle class="boise-dot" cx="244" cy="258" r="9"/>
+          <text class="map-city" x="262" y="248">Boise</text>
+          <text class="map-town" x="116" y="120">Baker City</text>
+          <text class="map-town" x="266" y="108">McCall</text>
+          <text class="map-town" x="449" y="403" text-anchor="middle">Burley</text>
+          <text class="map-town" x="226" y="322">Murphy</text>
+          <text class="map-town" x="152" y="236" text-anchor="end">Adrian</text>
+          <text class="map-wp" x="161" y="205" text-anchor="end">Ontario</text>
+          <text class="map-wp" x="268" y="160">Cascade</text>
+          <text class="map-wp" x="297" y="304">Mountain Home</text>
+          <text class="map-wp" x="392" y="360" text-anchor="middle">Twin Falls</text>
+        </svg>
 
-      <figcaption>Stylized map for illustration. Not to scale.</figcaption>
-    </figure>
+        <figcaption>Stylized map for illustration. Not to scale.</figcaption>
+      </figure>
   </div>
 </section>
 
@@ -346,126 +385,71 @@
     <div class="prose reveal">
       <p>Jweil Foodservice is Idaho's oldest broadline foodservice distributor. Since 1903, we have supplied the restaurants, schools, healthcare facilities and day cares that keep our communities fed.</p>
       <p>Over more than a century, the way kitchens are run has changed, but what our customers need has not: the right products, on time, from people who answer the phone. That is how we still do business today from Boise.</p>
+      <p><a class="link-arrow" href="about/">More about Jweil</a></p>
     </div>
   </div>
 </section>
 
-<section class="section" id="contact" aria-labelledby="contact-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-title">Become a customer</h2>
-      <p class="section-lead">Tell us about your business and what you need. A member of our team will get back to you.</p>
-    </header>
-
-    <div class="contact-grid">
-      <div class="form-wrap reveal">
-        <div class="form-banner" id="form-error" role="alert" hidden>
-          <strong>Sorry, we could not send your message.</strong>
-          Please call <a href="tel:+12083770590">(208) 377-0590</a> or email <a href="mailto:leads@jweil.com">leads@jweil.com</a>.
-        </div>
-        <form id="contact-form" method="post" action="contact.php" novalidate>
-          <div class="field">
-            <label for="f-name">Your name <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
-            <p class="field-error" id="e-name" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label for="f-business">Business name</label>
-            <input id="f-business" name="business" type="text" autocomplete="organization" aria-describedby="e-business">
-            <p class="field-error" id="e-business" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
-            <p class="field-error" id="e-email" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label for="f-phone">Phone</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-phone">
-            <p class="field-error" id="e-phone" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label for="f-city">City</label>
-            <input id="f-city" name="city" type="text" autocomplete="address-level2" aria-describedby="e-city">
-            <p class="field-error" id="e-city" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label for="f-type">Type of business</label>
-            <select id="f-type" name="type" aria-describedby="e-type">
-              <option value="">Select one</option>
-              <option>Restaurant</option>
-              <option>School/District</option>
-              <option>Healthcare/Senior living</option>
-              <option>Day care</option>
-              <option>Hotel/Hospitality</option>
-              <option>Caterer</option>
-              <option>Other</option>
-            </select>
-            <p class="field-error" id="e-type" aria-live="polite"></p>
-          </div>
-          <div class="field field--full">
-            <label for="f-message">How can we help? <span class="req" aria-hidden="true">*</span></label>
-            <textarea id="f-message" name="message" rows="5" required aria-describedby="e-message"></textarea>
-            <p class="field-error" id="e-message" aria-live="polite"></p>
-          </div>
-          <div class="hp" aria-hidden="true">
-            <label for="f-website">Leave this field empty</label>
-            <input id="f-website" name="website_url" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <input type="hidden" name="ts" value="">
-          <div class="field field--full form-actions">
-            <button class="btn btn--primary btn--lg" type="submit">Send message</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            <p class="form-note"><span class="req" aria-hidden="true">*</span> Required</p>
-          </div>
-        </form>
-      </div>
-
-      <aside class="contact-info reveal" aria-label="Contact details">
-        <div class="info-card">
-          <h3>Jweil Foodservice</h3>
-          <address>
-            5907 W Clinton St<br>
-            Boise, ID 83704
-          </address>
-          <p><strong>Phone:</strong> <a href="tel:+12083770590">(208) 377-0590</a></p>
-          <p><strong>Email:</strong> <a href="mailto:leads@jweil.com">leads@jweil.com</a></p>
-          <p><strong>Hours:</strong> Monday to Friday, 8:00 AM to 4:30 PM</p>
-        </div>
-        <div class="map-embed">
-          <iframe title="Map showing Jweil Foodservice at 5907 W Clinton St, Boise" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=-116.2800%2C43.6270%2C-116.2500%2C43.6420&amp;layer=mapnik&amp;marker=43.6345%2C-116.2650"></iframe>
-        </div>
-        <p><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=5907+W+Clinton+St+Boise+ID+83704" target="_blank" rel="noopener">Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></a></p>
-      </aside>
+<!-- chrome:cta:start -->
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="container cta-band-inner">
+    <div class="cta-band-text">
+      <h2 id="cta-title">Ready to open an account?</h2>
+      <p>Call <a href="tel:+12083770590">(208) 377-0590</a> or email <a href="mailto:leads@jweil.com">leads@jweil.com</a>, or tell us about your business online.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn--accent btn--lg" href="become-a-customer/">Become a Customer</a>
+      <a class="btn btn--ghost btn--lg" href="tel:+12083770590">Call (208) 377-0590</a>
     </div>
   </div>
 </section>
+<!-- chrome:cta:end -->
 
 </main>
 
+<!-- chrome:footer:start -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="footer-brand">
+    <div class="footer-col footer-brand">
       <img class="logo-footer" src="assets/brand/jweil-logo-white.svg" width="1018" height="441" alt="Jweil Foodservice" loading="lazy">
-    </div>
-    <div class="footer-col">
-      <h2 class="footer-h">Jweil Foodservice</h2>
       <address>
         5907 W Clinton St<br>
         Boise, ID 83704
       </address>
       <p><a href="tel:+12083770590">(208) 377-0590</a></p>
+      <p><a href="mailto:leads@jweil.com">leads@jweil.com</a></p>
       <p>Mon to Fri, 8:00 AM to 4:30 PM</p>
     </div>
-    <nav class="footer-col" aria-label="Footer">
-      <h2 class="footer-h">Explore</h2>
+    <nav class="footer-col" aria-label="Footer: Products">
+      <h2 class="footer-h">Products</h2>
       <ul>
-        <li><a href="./#who">Who We Serve</a></li>
-        <li><a href="./#carry">What We Carry</a></li>
-        <li><a href="./#area">Service Area</a></li>
-        <li><a href="./#about">About</a></li>
-        <li><a href="./#contact">Contact</a></li>
+        <li><a href="products/dry-goods/">Dry Goods</a></li>
+        <li><a href="products/frozen/">Frozen</a></li>
+        <li><a href="products/refrigerated-dairy/">Refrigerated and Dairy</a></li>
+        <li><a href="products/produce/">Produce</a></li>
+        <li><a href="products/meat-seafood/">Meat and Seafood</a></li>
+        <li><a href="products/beverages/">Beverages</a></li>
+        <li><a href="products/international/">International</a></li>
+        <li><a href="products/paper-disposables/">Paper and Disposables</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Footer: Who We Serve">
+      <h2 class="footer-h">Who We Serve</h2>
+      <ul>
+        <li><a href="who-we-serve/restaurants/">Restaurants</a></li>
+        <li><a href="who-we-serve/schools/">Schools</a></li>
+        <li><a href="who-we-serve/healthcare-senior-living/">Healthcare and Senior Living</a></li>
+        <li><a href="who-we-serve/day-cares/">Day Cares</a></li>
+        <li><a href="service-area/">Service Area</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Footer: Company">
+      <h2 class="footer-h">Company</h2>
+      <ul>
+        <li><a href="about/">About</a></li>
+        <li><a href="faq/">FAQ</a></li>
+        <li><a href="become-a-customer/">Become a Customer</a></li>
+        <li><a href="products/">All Products</a></li>
       </ul>
     </nav>
   </div>
@@ -477,24 +461,14 @@
     </ul>
   </div>
 </footer>
+<!-- chrome:footer:end -->
 
-<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="i-restaurant" viewBox="0 0 48 48"><path d="M14 6v14a4 4 0 0 0 4 4v18M10 6v12M18 6v12M14 6v12M34 42V6c-5 3-7 9-7 16h7"/></symbol>
-    <symbol id="i-school" viewBox="0 0 48 48"><path d="M4 18 24 8l20 10-20 10zM12 23v10c0 3 6 6 12 6s12-3 12-6V23M44 18v12"/></symbol>
-    <symbol id="i-health" viewBox="0 0 48 48"><rect x="6" y="8" width="36" height="32" rx="4"/><path d="M24 17v14M17 24h14"/></symbol>
-    <symbol id="i-home" viewBox="0 0 48 48"><path d="M6 23 24 8l18 15M10 20v21h28V20M20 41V29h8v12"/></symbol>
-    <symbol id="i-daycare" viewBox="0 0 48 48"><circle cx="24" cy="14" r="7"/><path d="M10 42c0-9 6-15 14-15s14 6 14 15M17 11c2 2 12 2 14 0"/></symbol>
-    <symbol id="i-dry" viewBox="0 0 64 64"><path d="M20 12h24l-3 8h-18zM17 20h30v34a3 3 0 0 1-3 3H20a3 3 0 0 1-3-3zM17 32h30M17 44h30"/></symbol>
-    <symbol id="i-frozen" viewBox="0 0 64 64"><path d="M32 8v48M10 20l44 24M10 44l44-24M26 12l6 5 6-5M26 52l6-5 6 5"/></symbol>
-    <symbol id="i-fridge" viewBox="0 0 64 64"><rect x="16" y="6" width="32" height="52" rx="4"/><path d="M16 26h32M22 14v6M22 34v10"/></symbol>
-    <symbol id="i-produce" viewBox="0 0 64 64"><path d="M32 20c-14-6-22 6-18 20 3 11 12 18 18 14 6 4 15-3 18-14 4-14-4-26-18-20zM32 20c0-6 3-10 8-12"/></symbol>
-    <symbol id="i-meat" viewBox="0 0 64 64"><path d="M10 38c0-12 10-22 24-22 10 0 18 6 18 14s-8 8-12 12c-5 6-14 12-22 6-5-3-8-6-8-10z"/><circle cx="38" cy="28" r="4"/></symbol>
-    <symbol id="i-drink" viewBox="0 0 64 64"><path d="M16 14h32l-4 42H20zM17 28h30M34 14l6-8"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><path d="M8 32h48M32 8c-10 12-10 36 0 48M32 8c10 12 10 36 0 48"/></symbol>
-    <symbol id="i-paper" viewBox="0 0 64 64"><path d="M14 22h36l-4 34H18zM14 22l4-10h28l4 10M24 32v16M40 32v16"/></symbol>
-  </defs>
-</svg>
+<!-- chrome:bottombar:start -->
+<div class="bottom-bar">
+  <a class="btn btn--ghost-dark" href="tel:+12083770590"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-phone"/></svg>Call</a>
+  <a class="btn btn--accent" href="become-a-customer/">Become a Customer</a>
+</div>
+<!-- chrome:bottombar:end -->
 
 <script src="js/main.js" defer></script>
 </body>

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 /*
  * Contact form handler.
- *   GET  contact.php?token=1  -> JSON {"ts":"<signed timestamp>"}
+ *   GET  contact.php?token=1  -> JSON {"ts":"<signed timestamp>"}  (the form on /become-a-customer/ fetches this)
  *   POST contact.php          -> validates, mails leads, redirects (303) or returns JSON
  */
 
@@ -92,7 +92,7 @@ function fail(array $errors, int $status = 422): never
     if (wants_json()) {
         respond_json(['ok' => false, 'errors' => $errors], $status);
     }
-    redirect('/?error=1#contact');
+    redirect('/become-a-customer/?error=1');
 }
 
 function same_origin(array $allowedHosts): bool
