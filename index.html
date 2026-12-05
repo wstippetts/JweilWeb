@@ -269,44 +269,73 @@
     <div class="area-text reveal">
       <p class="eyebrow">Service Area</p>
       <h2 id="area-title">Delivering across Idaho and Oregon</h2>
-      <p class="section-lead">Our trucks deliver from Boise across southern Idaho and eastern Oregon, from Baker City and McCall to Burley, and every community in between.</p>
-      <ul class="check-list">
-        <li>Baker City and Adrian, Oregon</li>
-        <li>McCall, Murphy and Burley, Idaho</li>
-        <li>Every community in between</li>
-        <li>Our own trucks and drivers</li>
-        <li>Restaurants, schools, healthcare and day cares</li>
-      </ul>
-      <p>Not sure whether we deliver to you? <a href="#contact">Ask us</a> or call <a href="tel:+12083770590">(208) 377-0590</a>.</p>
+      <p class="section-lead">Our own trucks leave Boise to serve kitchens from Baker City, Oregon to McCall, Murphy and Burley, Idaho, and the towns along the way.</p>
+      <div class="town-groups">
+        <div class="town-group">
+          <h3>Idaho</h3>
+          <ul class="town-chips">
+            <li>Boise &amp; the Treasure Valley</li>
+            <li>McCall</li>
+            <li>Cascade</li>
+            <li>Emmett</li>
+            <li>Mountain Home</li>
+            <li>Murphy</li>
+            <li>Twin Falls</li>
+            <li>Burley</li>
+          </ul>
+        </div>
+        <div class="town-group">
+          <h3>Oregon</h3>
+          <ul class="town-chips">
+            <li>Baker City</li>
+            <li>Ontario</li>
+            <li>Adrian</li>
+          </ul>
+        </div>
+      </div>
+      <p>Don't see your town? <a href="#contact">Ask us</a> or call <a href="tel:+12083770590">(208) 377-0590</a>.</p>
     </div>
     <figure class="area-map reveal">
       <svg class="map" viewBox="0 0 600 420" role="img" aria-labelledby="map-title map-desc" focusable="false">
         <title id="map-title">Map of southern Idaho and eastern Oregon with delivery routes from Boise</title>
-        <desc id="map-desc">Stylized map showing Oregon to the west and Idaho to the east. Delivery routes run from Boise west to Baker City and Adrian in Oregon, north to McCall, south to Murphy, and southeast to Burley in Idaho.</desc>
+        <desc id="map-desc">Stylized map showing Oregon to the west and Idaho to the east. Delivery routes run from Boise west through Ontario to Baker City, north through Emmett and Cascade to McCall, southeast through Mountain Home and Twin Falls to Burley, and short routes to Adrian and Murphy.</desc>
+        <defs>
+          <linearGradient id="g-or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7eefb"/><stop offset="1" stop-color="#d2dff5"/></linearGradient>
+          <linearGradient id="g-id" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d0dcf4"/><stop offset="1" stop-color="#b6c9ee"/></linearGradient>
+        </defs>
         <path class="map-state map-state--mt" d="M431 0 L478 104 L516 157 L600 157 L600 0 Z"/>
-        <path class="map-state map-state--or" d="M0 0 L218 0 L212 45 L201 100 L172 179 L172 420 L0 420 Z"/>
-        <path class="map-state map-state--id" d="M218 0 L431 0 L478 104 L516 157 L600 157 L600 420 L172 420 L172 179 L201 100 L212 45 Z"/>
+        <path class="map-state map-state--or" d="M0 0 L218 0 L212 45 L201 100 L176 179 L176 420 L0 420 Z"/>
+        <path class="map-state map-state--id" d="M218 0 L431 0 L478 104 L516 157 L600 157 L600 420 L176 420 L176 179 L201 100 L212 45 Z"/>
         <text class="map-label" x="80" y="350" text-anchor="middle">OREGON</text>
-        <text class="map-label" x="440" y="270" text-anchor="middle">IDAHO</text>
-        <path class="route" pathLength="1" d="M244 258 C 215 215, 150 170, 105 127"/>
-        <path class="route" pathLength="1" d="M244 258 C 235 210, 250 150, 252 111"/>
-        <path class="route" pathLength="1" d="M244 258 C 300 290, 380 360, 449 376"/>
+        <text class="map-label" x="470" y="250" text-anchor="middle">IDAHO</text>
+        <path class="route" pathLength="1" d="M244 258 C 215 245, 190 225, 171 209 C 150 190, 128 160, 105 127"/>
+        <path class="route" pathLength="1" d="M244 258 C 244 215, 262 190, 258 155 C 256 140, 254 125, 252 111"/>
+        <path class="route" pathLength="1" d="M244 258 C 262 282, 275 300, 287 310 S 305 322, 320 330 S 365 358, 392 374 S 430 380, 449 376"/>
         <path class="route" pathLength="1" d="M244 258 C 235 275, 222 290, 214 300"/>
         <path class="route" pathLength="1" d="M244 258 C 215 250, 190 245, 164 242"/>
-        <circle class="stop" cx="105" cy="127" r="5"/>
-        <circle class="stop" cx="252" cy="111" r="5"/>
-        <circle class="stop" cx="449" cy="376" r="5"/>
-        <circle class="stop" cx="214" cy="300" r="5"/>
-        <circle class="stop" cx="164" cy="242" r="5"/>
+        <circle class="waypoint" cx="171" cy="209" r="4"/>
+        <circle class="waypoint" cx="258" cy="155" r="4"/>
+        <circle class="waypoint" cx="287" cy="310" r="4"/>
+        <circle class="waypoint" cx="392" cy="374" r="4"/>
+        <circle class="stop" cx="105" cy="127" r="6"/>
+        <circle class="stop" cx="252" cy="111" r="6"/>
+        <circle class="stop" cx="449" cy="376" r="6"/>
+        <circle class="stop" cx="214" cy="300" r="6"/>
+        <circle class="stop" cx="164" cy="242" r="6"/>
         <circle class="boise-ring" cx="244" cy="258" r="16"/>
-        <circle class="boise-dot" cx="244" cy="258" r="8"/>
-        <text class="map-city" x="260" y="246">Boise</text>
-        <text class="map-town" x="115" y="118">Baker City</text>
-        <text class="map-town" x="264" y="108">McCall</text>
-        <text class="map-town" x="449" y="402" text-anchor="middle">Burley</text>
-        <text class="map-town" x="226" y="318">Murphy</text>
-        <text class="map-town" x="154" y="236" text-anchor="end">Adrian</text>
+        <circle class="boise-dot" cx="244" cy="258" r="9"/>
+        <text class="map-city" x="262" y="248">Boise</text>
+        <text class="map-town" x="116" y="120">Baker City</text>
+        <text class="map-town" x="266" y="108">McCall</text>
+        <text class="map-town" x="449" y="403" text-anchor="middle">Burley</text>
+        <text class="map-town" x="226" y="322">Murphy</text>
+        <text class="map-town" x="152" y="236" text-anchor="end">Adrian</text>
+        <text class="map-wp" x="161" y="205" text-anchor="end">Ontario</text>
+        <text class="map-wp" x="268" y="160">Cascade</text>
+        <text class="map-wp" x="297" y="304">Mountain Home</text>
+        <text class="map-wp" x="392" y="360" text-anchor="middle">Twin Falls</text>
       </svg>
+
       <figcaption>Stylized map for illustration. Not to scale.</figcaption>
     </figure>
   </div>
