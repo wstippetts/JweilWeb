@@ -188,6 +188,14 @@
     <h2>Item list</h2>
     <p>These are the kinds of items we carry in this category. Selection changes, so ask us what is on hand today or request our current list.</p>
     <div class="item-list">
+      <div class="item-filter">
+        <label for="item-filter">Filter this list</label>
+        <div class="item-filter-row">
+          <input class="item-filter-input" id="item-filter" type="search" autocomplete="off">
+          <button class="btn btn--primary btn--small item-filter-clear" type="button" hidden>Clear filter</button>
+        </div>
+        <p class="item-filter-status" role="status" aria-live="polite"></p>
+      </div>
       <details class="item-group" open>
         <summary><h3 class="item-group-title">Cheese</h3></summary>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Cheese">
@@ -211,6 +219,7 @@
               <tr><th scope="row">Blue cheese crumbles</th></tr>
               <tr><th scope="row">Hot pepper cheese</th></tr>
               <tr><th scope="row">Cream cheese</th></tr>
+              <tr><th scope="row">Parmesan cheese packets</th></tr>
             </tbody>
           </table>
         </div>
@@ -265,7 +274,72 @@
               <tr><th scope="row">Butter chips</th></tr>
               <tr><th scope="row">Margarine solids</th></tr>
               <tr><th scope="row">Whipped margarine</th></tr>
-              <tr><th scope="row">Butter alternative</th></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="item-group">
+        <summary><h3 class="item-group-title">Dressings and sauces</h3></summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Dressings and sauces">
+          <table class="table">
+            <caption class="sr-only">Dressings and sauces</caption>
+            <thead><tr><th scope="col">Item</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Mayonnaise</th></tr>
+              <tr><th scope="row">Ranch dressing</th></tr>
+              <tr><th scope="row">Jalapeno ranch dressing</th></tr>
+              <tr><th scope="row">Blue cheese dressing</th></tr>
+              <tr><th scope="row">Caesar dressing</th></tr>
+              <tr><th scope="row">Italian dressing</th></tr>
+              <tr><th scope="row">Thousand Island dressing</th></tr>
+              <tr><th scope="row">Honey mustard</th></tr>
+              <tr><th scope="row">Tartar sauce</th></tr>
+              <tr><th scope="row">Cocktail sauce</th></tr>
+              <tr><th scope="row">Clam base</th></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="item-group">
+        <summary><h3 class="item-group-title">Deli meats and bacon</h3></summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Deli meats and bacon">
+          <table class="table">
+            <caption class="sr-only">Deli meats and bacon</caption>
+            <thead><tr><th scope="col">Item</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Sliced bacon</th></tr>
+              <tr><th scope="row">Diced bacon</th></tr>
+              <tr><th scope="row">Bacon bits</th></tr>
+              <tr><th scope="row">Pit ham</th></tr>
+              <tr><th scope="row">Black Forest ham</th></tr>
+              <tr><th scope="row">Buffet ham</th></tr>
+              <tr><th scope="row">Sliced ham</th></tr>
+              <tr><th scope="row">Sliced turkey</th></tr>
+              <tr><th scope="row">Smoked turkey breast</th></tr>
+              <tr><th scope="row">Oven-browned turkey breast</th></tr>
+              <tr><th scope="row">Roast beef</th></tr>
+              <tr><th scope="row">Corned beef</th></tr>
+              <tr><th scope="row">Pastrami</th></tr>
+              <tr><th scope="row">Salami</th></tr>
+              <tr><th scope="row">Sliced pepperoni</th></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="item-group">
+        <summary><h3 class="item-group-title">Pickles, tortillas and toppings</h3></summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Pickles, tortillas and toppings">
+          <table class="table">
+            <caption class="sr-only">Pickles, tortillas and toppings</caption>
+            <thead><tr><th scope="col">Item</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Deli dill pickles</th></tr>
+              <tr><th scope="row">Long-sliced dill pickles</th></tr>
+              <tr><th scope="row">Sauerkraut</th></tr>
+              <tr><th scope="row">Flour tortillas</th></tr>
+              <tr><th scope="row">Whole wheat wraps</th></tr>
+              <tr><th scope="row">Tomato wraps</th></tr>
+              <tr><th scope="row">Chopped candy toppings</th></tr>
             </tbody>
           </table>
         </div>

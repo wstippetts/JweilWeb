@@ -8,19 +8,19 @@ All-purpose flour; Bread flour; Whole wheat flour; Yellow cornmeal; Corn starch;
 # Sugar, sweeteners and syrups
 Granulated sugar; Powdered sugar; Brown sugar; Sugar packets; Sugar substitute packets; Honey; Corn syrup; Pancake syrup; Breakfast syrup cups; Vanilla flavoring
 # Oils, shortening and fryer supplies
-Canola frying oil; Soybean frying oil; Rice bran frying oil; Coconut oil; Frying shortening; Lard; Canola salad oil; Olive oil blend; Pan and grill oil; Pan spray
+Canola frying oil; Soybean frying oil; Rice bran frying oil; Coconut oil; Frying shortening; Lard; Canola salad oil; Olive oil blend; Pan and grill oil; Butter alternative; Pan spray
 # Rice, beans and pasta
-Parboiled rice; Brown rice; Medium-grain rice; Rice pilaf; Dry pinto beans; Dry red beans; Elbow macaroni; Spaghetti; Fettuccine; Penne; Rotini; Lasagna noodles; Egg noodles; Steamed noodles; Rolled oats
+Parboiled rice; Brown rice; Medium-grain rice; Rice pilaf; Dry pinto beans; Dry red beans; Elbow macaroni; Spaghetti; Fettuccine; Penne; Rotini; Lasagna noodles; Egg noodles; Fine-cut noodles; Rolled oats
 # Spices and seasonings
 Ground black pepper; Restaurant-grind pepper; White pepper; Cayenne pepper; Crushed red pepper; Garlic powder; Granulated garlic; Minced garlic; Onion powder; Garlic salt; Seasoned salt; Lemon pepper; Steak seasoning; Italian seasoning; Ground cinnamon; Parsley flakes; Ground mustard; Curry powder; Taco seasoning; Granulated salt; Coarse salt; Stuffing mix
 # Sauces, dressings and condiments
-Ketchup; Mayonnaise; Prepared mustard; Honey mustard; Ranch dressing; Blue cheese dressing; Caesar dressing; Italian dressing; Thousand Island dressing; Barbecue sauce; Worcestershire sauce; Steak sauce; Tartar sauce; Cocktail sauce; Horseradish; White vinegar; Cider vinegar; Red wine vinegar; Malt vinegar; Cooking wine; Hollandaise sauce mix; Alfredo sauce mix; Cheese sauce; Marinara sauce; Pizza sauce; Spaghetti sauce; Tomato paste; Tomato puree; Tomato sauce
+Ketchup; Mayonnaise; Prepared mustard; Salad dressing mixes; Barbecue sauce; Worcestershire sauce; Steak sauce; Horseradish; White vinegar; Cider vinegar; Red wine vinegar; Malt vinegar; Cooking wine; Hollandaise sauce mix; Alfredo sauce mix; Cheese sauce; Marinara sauce; Pizza sauce; Spaghetti sauce; Tomato paste; Tomato puree; Tomato sauce
 # Portion packs and single-serve
-Ketchup packets; Mustard packets; Mayonnaise packets; Salad dressing cups; Sweet and sour sauce cups; Barbecue sauce cups; Honey mustard cups; Cocktail sauce cups; Tartar sauce packets; Hot sauce packets; Taco sauce packets; Soy sauce packets; Jam and jelly cups; Salt and pepper packets; Parmesan cheese packets; Crushed red pepper packets; Lemon juice packets; Sweet relish packets; Saltine crackers; Oyster crackers; Club-style crackers
+Ketchup packets; Mustard packets; Mayonnaise packets; Salad dressing cups; Sweet and sour sauce cups; Barbecue sauce cups; Honey mustard cups; Cocktail sauce cups; Tartar sauce packets; Hot sauce packets; Taco sauce packets; Soy sauce packets; Jam and jelly cups; Salt and pepper packets; Crushed red pepper packets; Lemon juice packets; Sweet relish packets; Saltine crackers; Oyster crackers; Club-style crackers
 # Pickles, olives and relish
-Dill pickle chips; Dill pickle spears; Deli dill pickles; Sweet pickle relish; Hamburger relish; Dill relish; Sauerkraut; Pepperoncini; Sliced jalapenos; Sliced black olives; Pitted black olives; Stuffed green olives; Maraschino cherries; Pickled beets
+Dill pickle chips; Sweet pickle relish; Hamburger relish; Dill relish; Pepperoncini; Sliced jalapenos; Sliced black olives; Pitted black olives; Stuffed green olives; Maraschino cherries; Pickled beets
 # Gravy, soup bases and broth
-Sausage gravy; Country gravy; Brown gravy; Turkey gravy; Chicken gravy; Au jus mix; Beef soup base; Chicken soup base; Clam base; Cream soup base; Chicken bouillon; Chicken broth; Beef broth; Cream of chicken soup; Cream of mushroom soup; Tomato soup; Canned chili
+Sausage gravy; Country gravy; Brown gravy; Turkey gravy; Chicken gravy; Au jus mix; Beef soup base; Chicken soup base; Cream soup base; Chicken bouillon; Chicken broth; Beef broth; Cream of chicken soup; Cream of mushroom soup; Tomato soup; Canned chili
 # Canned vegetables
 Cut green beans; Whole kernel corn; Sliced carrots; Sliced beets; Pumpkin; Diced tomatoes; Whole peeled tomatoes; Crushed tomatoes; Kidney beans; Black beans; Pinto beans; Garbanzo beans; Great northern beans; Baked beans; Refried beans; Water chestnuts; Artichoke hearts; Roasted red pepper strips; Mushrooms; Diced green chilies
 # Canned fruit and pie fillings
@@ -30,11 +30,9 @@ Chunk light tuna; Tuna pouches; Chopped clams
 # Jams, jellies and spreads
 Strawberry jam; Blackberry jam; Grape jelly; Orange marmalade; Apple butter; Fruit spreads; Creamy peanut butter
 # Baking and dessert supplies
-Vanilla icing; Chocolate icing; Maple icing; Sprinkles; Chocolate drops; Hot fudge topping; Chocolate syrup; Caramel topping; Butterscotch topping; Marshmallow creme; Crushed fruit toppings; Sundae toppings; Chopped candy toppings; Cookie pieces for toppings; Instant pudding mix; Gelatin; Evaporated milk; Sweetened condensed milk; Pie shells
+Vanilla icing; Chocolate icing; Maple icing; Sprinkles; Chocolate drops; Hot fudge topping; Chocolate syrup; Caramel topping; Butterscotch topping; Marshmallow creme; Crushed fruit toppings; Sundae toppings; Cookie pieces for toppings; Instant pudding mix; Gelatin; Evaporated milk; Sweetened condensed milk
 # Snacks and crackers
 Individual bags of potato chips; Saltine crackers; Oyster crackers; Graham snacks; Candied pecans; Granulated peanuts
-# Bread and rolls
-Hamburger buns; Kaiser buns; Onion buns; Potato rosette buns; Split-top buns; Hot dog buns; Gluten-free hamburger buns; Hoagie rolls; Sourdough hoagie rolls; Dinner rolls; Wheat rolls; Ciabatta rolls; Wheatberry bread; Sourdough bread; Rye bread; Marble rye bread; Honey wheat bread; Open-top loaves; Texas toast; French toast slices; English muffins; Croissants
 
 ## frozen
 # French fries and potatoes
@@ -45,24 +43,38 @@ Breaded mozzarella sticks; Battered mozzarella sticks; Mozzarella nuggets; Bread
 Baby carrots; Diced carrots; Sliced carrots; Cut broccoli; Broccoli florets; Cauliflower; Brussels sprouts; Cut green beans; Whole kernel corn; Fire-grilled corn; Peas; Peas and carrots; Mixed vegetables; California blend; Stir-fry vegetables; Fajita vegetable blend; Roasted peppers and onions; Sauteed mushrooms; Fire-roasted vegetables; Guacamole
 # Fruit
 Sliced strawberries; Blueberries; Raspberries; Dark sweet cherries; Pineapple cubes
-# Pizza, dough and breads
-Parbaked pizza crusts; Self-rising pizza crusts; Cauliflower pizza crusts; Cheese pizza; Dough balls; Parbaked breadsticks; Buttermilk biscuit dough; Biscuits; Texas toast; Naan flatbread; Garden burgers
+# Breads and rolls
+Hamburger buns; Kaiser buns; Onion buns; Potato rosette buns; Split-top buns; Hot dog buns; Gluten-free hamburger buns; Hoagie rolls; Sourdough hoagie rolls; Dinner rolls; Wheat rolls; Ciabatta rolls; Wheatberry bread; Sourdough bread; Rye bread; Marble rye bread; Honey wheat bread; Open-top loaves; Texas toast; French toast slices; English muffins; Croissants
+# Tortillas and flatbreads
+Flour tortillas; Whole wheat tortillas; Spinach wraps; Garlic herb wraps; Jalapeno cheddar wraps; Corn tortillas; Corn and flour blend tortillas; Tortilla chips for frying; Pita bread; Naan flatbread; Flatbread
+# Pizza, dough and pie shells
+Parbaked pizza crusts; Self-rising pizza crusts; Cauliflower pizza crusts; Dough balls; Parbaked breadsticks; Buttermilk biscuit dough; Biscuits; Pie shells
 # Cookies, donuts and sweet bakery
-Chocolate chip cookies; Peanut butter cookies; Oatmeal raisin cookies; Sugar cookies; Cookie dough; School cookies; Mini donuts; Unfilled donuts; Jumbo cinnamon rolls; Square croissants; Cheesecake bites; Churros; Belgian waffles; Mini waffles
+Chocolate chip cookies; Peanut butter cookies; Oatmeal raisin cookies; Sugar cookies; Cookie dough; School cookies; Mini donuts; Unfilled donuts; Jumbo cinnamon rolls; Square croissants; Cheesecake bites; Churros; Belgian waffles; Mini waffles; Cheesecake and cookie topping pieces; Fortune cookies
 # Soups, pasta and entrees
-Cream of potato soup; Broccoli cheese soup; Chicken noodle soup; Chicken and rice soup; Tomato basil bisque; Vegetable beef soup; Minestrone; Italian wedding soup; Clam chowder; Cheddar soup; Pasta fagioli; Chicken tortilla soup; Beef ravioli; Penne pasta; Lasagna sheets; Vegetable fried rice; Scrambled eggs; Diced eggs
+Cream of potato soup; Broccoli cheese soup; Chicken noodle soup; Chicken and rice soup; Tomato basil bisque; Vegetable beef soup; Minestrone; Italian wedding soup; Clam chowder; Cheddar soup; Pasta fagioli; Chicken tortilla soup; Beef ravioli; Penne pasta; Lasagna sheets; Vegetable fried rice; Steamed noodles; Chili with beans; Scrambled eggs; Diced eggs
+# Mexican and Asian entrees
+Burritos; Chimichangas; Taquitos; Beef tacos; Tamales; Taco meat filling; Egg rolls; Potstickers; Tempura chicken and pork
+# Meat and seafood
+Beef patties; Ground beef; Steaks and finger steaks; Chicken breasts and fillets; Chicken tenders and nuggets; Chicken wings; Turkey roasts; Bacon; Sausage; Hot dogs and franks; Pork chops and loin; Meatballs; Cod, pollock and haddock; Salmon portions; Shrimp; Garden burgers
 # Frozen yogurt and sorbet
 Frozen yogurt in assorted flavors; Fruit sorbet; Non-fat frozen yogurt
 
 ## refrigerated-dairy
 # Cheese
-Mild cheddar blocks; Mild cheddar loaves; Monterey jack blocks; Shredded cheddar; Shredded mozzarella; Shredded cheddar and jack blend; Shredded pizza cheese blend; Shredded Parmesan; Sliced American cheese; Sliced provolone; Sliced Swiss; Sliced pepper jack; Sliced mild cheddar; Blue cheese crumbles; Hot pepper cheese; Cream cheese
+Mild cheddar blocks; Mild cheddar loaves; Monterey jack blocks; Shredded cheddar; Shredded mozzarella; Shredded cheddar and jack blend; Shredded pizza cheese blend; Shredded Parmesan; Sliced American cheese; Sliced provolone; Sliced Swiss; Sliced pepper jack; Sliced mild cheddar; Blue cheese crumbles; Hot pepper cheese; Cream cheese; Parmesan cheese packets
 # Milk, cream and cultured dairy
 Whole milk; Chocolate milk; Strawberry milk; Buttermilk; Heavy cream; Half and half; Half and half cups; Sour cream; Cottage cheese; Whipped topping; Soft-serve mix, vanilla; Soft-serve mix, chocolate
 # Eggs
 Large shell eggs; Medium shell eggs; Extra-large shell eggs; Liquid whole eggs
 # Butter and margarine
-Salted butter; Whipped butter; Butter chips; Margarine solids; Whipped margarine; Butter alternative
+Salted butter; Whipped butter; Butter chips; Margarine solids; Whipped margarine
+# Dressings and sauces
+Mayonnaise; Ranch dressing; Jalapeno ranch dressing; Blue cheese dressing; Caesar dressing; Italian dressing; Thousand Island dressing; Honey mustard; Tartar sauce; Cocktail sauce; Clam base
+# Deli meats and bacon
+Sliced bacon; Diced bacon; Bacon bits; Pit ham; Black Forest ham; Buffet ham; Sliced ham; Sliced turkey; Smoked turkey breast; Oven-browned turkey breast; Roast beef; Corned beef; Pastrami; Salami; Sliced pepperoni
+# Pickles, tortillas and toppings
+Deli dill pickles; Long-sliced dill pickles; Sauerkraut; Flour tortillas; Whole wheat wraps; Tomato wraps; Chopped candy toppings
 
 ## meat-seafood
 # Ground beef and patties
