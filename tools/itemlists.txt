@@ -50,13 +50,15 @@ Flour tortillas; Whole wheat tortillas; Spinach wraps; Garlic herb wraps; Jalape
 # Pizza, dough and pie shells
 Parbaked pizza crusts; Self-rising pizza crusts; Cauliflower pizza crusts; Dough balls; Parbaked breadsticks; Buttermilk biscuit dough; Biscuits; Pie shells
 # Cookies, donuts and sweet bakery
-Chocolate chip cookies; Peanut butter cookies; Oatmeal raisin cookies; Sugar cookies; Cookie dough; School cookies; Mini donuts; Unfilled donuts; Jumbo cinnamon rolls; Square croissants; Cheesecake bites; Churros; Belgian waffles; Mini waffles; Cheesecake and cookie topping pieces; Fortune cookies
+Chocolate chip cookies; Peanut butter cookies; Oatmeal raisin cookies; Sugar cookies; Cookie dough; Mini donuts; Unfilled donuts; Jumbo cinnamon rolls; Square croissants; Cheesecake bites; Churros; Belgian waffles; Mini waffles; Cheesecake and cookie topping pieces; Fortune cookies
 # Soups, pasta and entrees
 Cream of potato soup; Broccoli cheese soup; Chicken noodle soup; Chicken and rice soup; Tomato basil bisque; Vegetable beef soup; Minestrone; Italian wedding soup; Clam chowder; Cheddar soup; Pasta fagioli; Chicken tortilla soup; Beef ravioli; Penne pasta; Lasagna sheets; Vegetable fried rice; Steamed noodles; Chili with beans; Scrambled eggs; Diced eggs
 # Mexican and Asian entrees
 Burritos; Chimichangas; Taquitos; Beef tacos; Tamales; Taco meat filling; Egg rolls; Potstickers; Tempura chicken and pork
-# Meat and seafood
-Beef patties; Ground beef; Steaks and finger steaks; Chicken breasts and fillets; Chicken tenders and nuggets; Chicken wings; Turkey roasts; Bacon; Sausage; Hot dogs and franks; Pork chops and loin; Meatballs; Cod, pollock and haddock; Salmon portions; Shrimp; Garden burgers
+# Meat
+Beef patties; Ground beef; Steaks and finger steaks; Chicken breasts and fillets; Chicken tenders and nuggets; Chicken wings; Turkey roasts; Bacon; Sausage; Hot dogs and franks; Pork chops and loin; Meatballs; Garden burgers
+# Fish and shrimp
+Breaded cod; Battered cod; Cod portions; Battered pollock; Breaded pollock; Battered haddock; Breaded haddock; Salmon portions; Fish nuggets; Breaded shrimp; Coconut shrimp; Cooked salad shrimp; Imitation shrimp; Imitation crab flakes; Imitation crab cakes; Breaded clam strips
 # Frozen yogurt and sorbet
 Frozen yogurt in assorted flavors; Fruit sorbet; Non-fat frozen yogurt
 
@@ -76,7 +78,7 @@ Sliced bacon; Diced bacon; Bacon bits; Pit ham; Black Forest ham; Buffet ham; Sl
 # Pickles, tortillas and toppings
 Deli dill pickles; Long-sliced dill pickles; Sauerkraut; Flour tortillas; Whole wheat wraps; Tomato wraps; Chopped candy toppings
 
-## meat-seafood
+## meat
 # Ground beef and patties
 Beef patties, 2-to-1; Beef patties, 3-to-1; Beef patties, 4-to-1; Beef patties, 5-to-1; Beef patties, 6-to-1; Beef patties, 8-to-1; Smash patties; Sirloin patties; Charbroiled patties; Bulk ground beef, 80/20
 # Steaks and specialty beef
@@ -89,8 +91,6 @@ Raw turkey breast; Smoked turkey breast; Oven-browned turkey breast; Turkey brea
 Sliced bacon; Thick-cut bacon; Pepper bacon; Precooked bacon; Diced bacon; Bacon pieces; Bacon bits; Breakfast sausage links; Breakfast sausage patties; Sausage crumbles; Bulk sausage; Polish sausage; Bratwurst; Cheddar sausage links; Jalapeno sausage links; Chorizo; Pork chops; Pork loin; Pork butts; Pork belly burnt ends; Pulled pork; Italian meatballs
 # Hot dogs and corn dogs
 Beef hot dogs; Beef franks; Pork and beef franks; Corn dogs; Mini corn dogs; Sausage pancake wraps
-# Fish and seafood
-Breaded cod; Battered cod; Cod portions; Battered pollock; Breaded pollock; Battered haddock; Breaded haddock; Salmon portions; Fish nuggets; Breaded shrimp; Coconut shrimp; Cooked salad shrimp; Imitation shrimp; Imitation crab flakes; Breaded clam strips; Chopped clams; Crab cakes
 
 ## beverages
 # Coffee, tea and cocoa

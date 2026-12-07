@@ -3,7 +3,7 @@
   Scaffolds a new page from tools/templates/page.html at <Slug>/index.html and syncs the chrome.
 .EXAMPLE
   .\tools\new-page.ps1 -Slug products/dry-goods -Title "Dry Goods | J Weil Foodservice" -H1 "Dry goods" -Description "..." -Label "Dry Goods"
-.PARAMETER Slug         Directory path without leading/trailing slash, e.g. who-we-serve/schools (depth is computed from it).
+.PARAMETER Slug         Directory path without leading/trailing slash, e.g. who-we-serve/c-stores (depth is computed from it).
 .PARAMETER Title        Browser title (about 50-60 characters).
 .PARAMETER H1           Page heading.
 .PARAMETER Description  Meta description (about 140-155 characters); also used as the stub lead paragraph.

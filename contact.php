@@ -25,7 +25,7 @@ if (!is_array($config) || empty($config['to']) || empty($config['from']) || empt
 
 const MIN_FILL_SECONDS = 3;
 const MAX_AGE_SECONDS  = 7200;
-const TYPES = ['Restaurant', 'School/District', 'Healthcare/Senior living', 'Day care',
+const TYPES = ['Restaurant', 'C-Store', 'Healthcare/Senior living', 'Day care',
                'Hotel/Hospitality', 'Caterer', 'Other'];
 
 $secret      = (string) $config['secret'];
