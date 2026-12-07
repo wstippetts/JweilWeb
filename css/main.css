@@ -66,7 +66,7 @@ ul { margin: 0; padding: 0; }
 .site-header { position: sticky; top: 0; z-index: 100; background: #fff; border-bottom: 1px solid var(--line); transition: background-color .3s, box-shadow .3s, border-color .3s; }
 .header-inner { display: flex; align-items: center; gap: 16px; height: var(--header-h-small); transition: height .3s; }
 .brand { display: block; flex: none; line-height: 0; }
-.logo { height: 44px; width: auto; transition: height .3s; }
+.logo { height: 34px; width: auto; transition: height .3s; }
 .logo--light { display: none; }
 .nav { margin-left: auto; align-self: stretch; }
 .nav-list { list-style: none; display: flex; align-items: stretch; gap: 2px; height: 100%; }
@@ -101,7 +101,7 @@ html:not(.js) .sub-toggle { display: none; }
 .menu-toggle[aria-expanded="true"] .menu-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
 .menu-toggle[aria-expanded="true"] .menu-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
 
-@media (min-width: 981px) { .header-inner { height: var(--header-h); } .is-scrolled .header-inner { height: var(--header-h-small); } .logo { height: 56px; } .is-scrolled .logo { height: 40px; } }
+@media (min-width: 981px) { .header-inner { height: var(--header-h); } .is-scrolled .header-inner { height: var(--header-h-small); } .logo { height: 46px; } .is-scrolled .logo { height: 36px; } }
 @media (min-width: 701px) and (max-width: 980px), (min-width: 1160px) { .header-phone { display: inline-flex; } }
 
 /* Mobile nav (JS present). Without JS the top-level links simply wrap below; hub pages list the sub-pages. */
@@ -130,7 +130,7 @@ html:not(.js) .sub-toggle { display: none; }
   .js .site-header--hero:not(.is-scrolled):has(.nav.is-open) { background: var(--navy); }
 }
 @media (max-width: 700px) { .btn--header { display: none; } .js .menu-toggle, .menu-toggle { margin-left: auto; } .header-phone { display: none; } }
-@media (max-width: 420px) { .logo { height: 38px; } }
+@media (max-width: 420px) { .logo { height: 30px; } }
 
 .site-header--hero { position: fixed; left: 0; right: 0; }
 /* Transparent header over hero (JS only, so it never sits unreadable without scripts) */
@@ -270,7 +270,7 @@ html:not(.js) .sub-toggle { display: none; }
 .footer-inner { display: grid; gap: 32px; }
 @media (min-width: 600px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 981px) { .footer-inner { grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 40px; } }
-.logo-footer { width: 200px; height: auto; margin-bottom: 18px; }
+.logo-footer { width: 260px; max-width: 100%; height: auto; margin-bottom: 18px; }
 .footer-h { font: 700 .8125rem var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: var(--sky); margin: 0 0 12px; }
 .footer-col ul { list-style: none; }
 .footer-col li a { display: inline-block; padding: 8px 0; }
@@ -481,3 +481,7 @@ html:not(.js) .sub-toggle { display: none; }
 .item-group .table tbody tr[hidden] { display: none; }
 .item-list + .btn-row { margin-top: 24px; }
 .item-filter-clear[hidden] { display: none; }
+
+/* The logo is blue and red, so it sits on a white plate over dark backgrounds */
+.logo--light, .logo-footer { box-sizing: content-box; background: #fff; border-radius: 6px; padding: 6px 10px; }
+.logo-footer { box-sizing: border-box; }

@@ -35,3 +35,8 @@ Marcellus (Astigmatic, SIL Open Font License, see `tools/fonts/OFL-Marcellus.txt
 
 - Keep clear space around the logo of at least the height of the "W" in WEIL.
 - Don't stretch, recolor, add effects to, or re-typeset the logo.
+
+## Current site logo
+The site uses the logo supplied by the client (`../LOGO J WEIL JPEG.jpg`), cropped with a transparent
+background as `jweil-logo.png`. `png/jweil-logo-600.png` is the same art on white for structured data.
+It sits on a white plate over dark backgrounds. The `jweil-logo*.svg` lockups above are no longer used.
