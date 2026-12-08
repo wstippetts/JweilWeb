@@ -206,5 +206,6 @@ Any static server works. Preview must work both at the domain root and under a s
 ## Other files
 
 - `sitemap.xml`: add every new indexable page. `thank-you.html` and `404.html` are `noindex` and not listed.
+- `llms.txt`: plain-language summary of the business and page index for AI assistants (llmstxt.org format). Update it with any new page, or any change to contact details, hours, service area, customer types or product categories.
 - `.htaccess`: serves `index.html` for directories, 301s `/index.html` to the directory URL, denies `/tools/`, `/docs/` and `*.ps1`; CSP unchanged.
 - `assets/icons.svg`, `css/main.css`, `js/main.js` are cached for a year: add `?v=N` to the link/script URLs (in `page.html`, `index.html` and the other pages) when changing them in production.
