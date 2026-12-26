@@ -18,7 +18,7 @@ Everything below comes from public listings. **The client must confirm it before
 | Main phone | (208) 377-0590 | Confirmed (several sources) |
 | Fax | (208) 378-1682 (BBB only) | Possibly outdated |
 | Hours | Mon–Fri 8:00 AM–4:30 PM, closed weekends | Nextdoor only – verify |
-| Founded | 1903 (company's own job-listing text) vs. 1947 (BBB) | **Client to confirm** |
+| Founded | 1897 (owner correction, 2026-12-26) vs. 1947 (BBB) | Confirmed: 1897 |
 | Claim | "Idaho's oldest broad line food service distributor" | Company's own wording (Indeed snippet) – confirm before using |
 | Customers | Restaurants, nursing homes, day cares, hospitals, school districts; also sells to the public | Company wording plus a review |
 | Service area | "Idaho and surrounding states" | Company wording – which states? |

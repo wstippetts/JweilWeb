@@ -8,7 +8,7 @@ Run the scripts from the project root. If script execution is disabled on the ma
 
 ## Content rules (read first)
 
-- Only state facts the owner confirmed: Boise HQ 5907 W Clinton St, Boise, ID 83704; (208) 377-0590; leads@jweil.com; Mon-Fri 8:00 AM to 4:30 PM (from a listing, still to confirm); founded 1903; customers are restaurants, schools, healthcare and senior living, day cares; Idaho and Oregon; towns Baker City, Ontario, Adrian (OR) and Boise/Treasure Valley, McCall, Cascade, Emmett, Mountain Home, Murphy, Twin Falls, Burley (ID).
+- Only state facts the owner confirmed: Boise HQ 5907 W Clinton St, Boise, ID 83704; (208) 377-0590; leads@jweil.com; Mon-Fri 8:00 AM to 4:30 PM (from a listing, still to confirm); founded 1897; customers are restaurants, schools, healthcare and senior living, day cares; Idaho and Oregon; towns Baker City, Ontario, Adrian (OR) and Boise/Treasure Valley, McCall, Cascade, Emmett, Mountain Home, Murphy, Twin Falls, Burley (ID).
 - Do not invent or imply: truck, route or fleet counts, public sales, awards, certifications, minimum orders, delivery days or cutoffs, prices, stock, credit terms, response times.
 - No vendors, suppliers, brand names or co-ops, and no membership or affiliation claims of any kind.
 - No other companies by name. No AI or tool attribution anywhere (comments, meta, credits).
@@ -112,7 +112,7 @@ Content sections alternate `<section class="section">`, `<section class="section
         <details><summary>Question?</summary><div class="faq-body"><p>First sentence answers it.</p></div></details>
       </div>
 
-- Callout: `<div class="callout"><span class="callout-title">Title</span><p>Text.</p></div>` (`callout--accent` for red edge). Badge: `<span class="badge">Since 1903</span>`. Tags: `<ul class="tag-list"><li>Boise</li><li><a href="...">Linked</a></li></ul>`.
+- Callout: `<div class="callout"><span class="callout-title">Title</span><p>Text.</p></div>` (`callout--accent` for red edge). Badge: `<span class="badge">Since 1897</span>`. Tags: `<ul class="tag-list"><li>Boise</li><li><a href="...">Linked</a></li></ul>`.
 - Tables: wrap in `<div class="table-wrap" tabindex="0" role="region" aria-label="..."><table class="table">` with `<caption>`, `<th scope="col">`, and `<th scope="row">` for the first cell of each row. Add `table--stack` and `data-label="Pack"` on `td`s to stack rows on phones.
 - Item list (category drill-down). Group heading is an `h3` inside `summary`; keep group tables to three columns Item / Description / Pack. The filter UI is hidden without JS and is wired by `js/main.js` automatically; include it only when a page has about 60 or more items:
 

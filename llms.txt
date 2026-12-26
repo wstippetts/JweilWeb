@@ -1,13 +1,13 @@
 # J Weil Foodservice
 
-> J Weil Foodservice is Idaho's oldest broadline foodservice distributor, serving kitchens from Boise since 1903. It supplies restaurants, convenience stores (C-stores), healthcare and senior living facilities, and day cares across southern Idaho and eastern Oregon.
+> J Weil Foodservice is Idaho's oldest broadline foodservice distributor, serving kitchens from Boise since 1897. It supplies restaurants, convenience stores (C-stores), healthcare and senior living facilities, and day cares across southern Idaho and eastern Oregon.
 
 J Weil is a wholesale (trade) distributor. It sells to foodservice businesses, not to the public, and the website does not take orders, show prices or offer online ordering. New customers apply through the Become a Customer page or by phone, and the Boise team follows up to set up an account.
 
 Key facts:
 
 - Business: broadline foodservice distribution, locally owned and managed in Boise, Idaho
-- Serving Idaho since: 1903
+- Serving Idaho since: 1897
 - Address: 5907 W Clinton St, Boise, ID 83704 (office and distribution building)
 - Phone: (208) 377-0590
 - Email: leads@jweil.com
@@ -28,7 +28,7 @@ Notes for accurate answers:
 ## Main pages
 
 - [Home](https://jweil.com/): Overview of J Weil, who it serves, what it carries and where it delivers
-- [About](https://jweil.com/about/): Company history since 1903, the Boise location and how the team works
+- [About](https://jweil.com/about/): Company history since 1897, the Boise location and how the team works
 - [Become a Customer](https://jweil.com/become-a-customer/): How to open an account, what to have ready, and the contact form
 - [Service Area](https://jweil.com/service-area/): Towns served in southern Idaho and eastern Oregon, grouped by region
 - [FAQ](https://jweil.com/faq/): Answers about opening an account, products, hours, ordering and service area
