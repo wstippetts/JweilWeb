@@ -65,9 +65,11 @@ ExpiresByType application/xml "access plus 1 day"
 ExpiresByType text/plain "access plus 1 day"
 </IfModule>
 <IfModule mod_headers.c>
-<LocationMatch "^/(assets|css|js|fonts)/">
-    Header set Cache-Control "public, max-age=31536000, immutable"
-</LocationMatch>
+# <LocationMatch> is not allowed in .htaccess (it causes a 500), so match by request path.
+<IfModule mod_setenvif.c>
+    SetEnvIf Request_URI "^/(assets|css|js|fonts)/" LONG_CACHE
+    Header set Cache-Control "public, max-age=31536000, immutable" env=LONG_CACHE
+</IfModule>
 <Files "contact.php">
     Header set Cache-Control "no-store"
 </Files>
